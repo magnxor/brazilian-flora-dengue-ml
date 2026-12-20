@@ -1,0 +1,70 @@
+{
+  "chembl_version": "ChEMBL_37",
+  "chembl_release_date": "2026-05-01",
+  "targets_dengue_consultados": {
+    "CHEMBL613728": "dengue virus type 4 | ORGANISM | dengue virus type 4",
+    "CHEMBL613757": "Dengue virus | ORGANISM | Dengue virus",
+    "CHEMBL5980": "Genome polyprotein | SINGLE PROTEIN | dengue virus type 2",
+    "CHEMBL613360": "dengue virus type 1 | ORGANISM | dengue virus type 1",
+    "CHEMBL613966": "dengue virus type 2 | ORGANISM | dengue virus type 2",
+    "CHEMBL612717": "dengue virus type 3 | ORGANISM | dengue virus type 3",
+    "CHEMBL3308998": "Genome polyprotein | SINGLE PROTEIN | dengue virus type 2",
+    "CHEMBL3559678": "Genome polyprotein | SINGLE PROTEIN | dengue virus type 2",
+    "CHEMBL4295629": "Nonstructural protein 5 | SINGLE PROTEIN | Dengue virus",
+    "CHEMBL5705862": "NS3 protease | SINGLE PROTEIN | dengue virus type 1",
+    "CHEMBL5705863": "NS3 protease | SINGLE PROTEIN | dengue virus type 3",
+    "CHEMBL5705864": "NS3 protease | SINGLE PROTEIN | dengue virus type 4"
+  },
+  "alvos_que_contribuiram_com_registros_de_protease": {
+    "CHEMBL5980": 3017,
+    "CHEMBL5705863": 108,
+    "CHEMBL5705864": 108,
+    "CHEMBL5705862": 107,
+    "CHEMBL3308998": 51,
+    "CHEMBL3559678": 10
+  },
+  "registros_brutos_todos_os_alvos_dengue": 17713,
+  "registros_IC50_Ki_em_nM": 7315,
+  "registros_protease_NS2B_NS3": 5806,
+  "ensaios_excluidos_celulares_ou_ppi": [
+    "Inhibition of DENV-2 NS2B/NS3 protease expressed in HEK293 cells cotransfected with CFP-trrg-YFP incubated for 24 hrs by FRET assay",
+    "Inhibition of DENV2 His tagged NS2B (48 to 95 residues)/NS3 (1 to 185 residues) protein protein interaction",
+    "Inhibition of DENV2 NS2B-NS3 serine protease expressed in human Huh7 cells after 3 days by Phospha-Light SEAP reporter gene Assay",
+    "Inhibition of Dengue virus 2 GFP/DsRed fused NS2B-NS3 protease co-transfected in HEK293T cells by Western blot analysis",
+    "Inhibition of NS2B-NS3 protease in DENV2 EDEN2 infected in human Huh-7 cells"
+  ],
+  "relacoes": {
+    ">": 3785,
+    "=": 2005,
+    "<": 15,
+    ">=": 1
+  },
+  "registros_smiles_invalido_ou_ausente": 2,
+  "moleculas_unicas_validas": 3070,
+  "moleculas_com_pIC50_exato": 947,
+  "moleculas_so_com_medida_censurada": 2123,
+  "moleculas_com_rotulos_conflitantes": 75,
+  "corte_atividade": "ativo se IC50 <= 10 uM (pIC50 >= 5.0)",
+  "ativos": 252,
+  "inativos": 2818,
+  "fracao_ativos": 0.08208469055374593,
+  "pIC50_distribuicao_medidas_exatas_por_molecula": {
+    "count": 947.0,
+    "mean": 4.696111461013564,
+    "std": 0.6041051394444685,
+    "min": 3.4236586497942074,
+    "25%": 4.239649156823278,
+    "50%": 4.5584933875058855,
+    "75%": 5.026872146400301,
+    "max": 8.045757490560675
+  },
+  "pIC50_quantis": {
+    "0.05": 4.029302949275371,
+    "0.1": 4.068264721715433,
+    "0.25": 4.239649156823278,
+    "0.5": 4.5584933875058855,
+    "0.75": 5.026872146400301,
+    "0.9": 5.42736406341061,
+    "0.95": 5.762104003504215
+  }
+}

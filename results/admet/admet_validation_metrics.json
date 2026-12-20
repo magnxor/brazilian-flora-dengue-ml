@@ -1,0 +1,657 @@
+{
+  "fonte": {
+    "pacote_referencia": "PyTDC 1.1.15 (IDs de download em tdc/metadata.py, name2id)",
+    "servidor": "https://dataverse.harvard.edu/api/access/datafile/<id>",
+    "arquivos": {
+      "DILI": {
+        "url": "https://dataverse.harvard.edu/api/access/datafile/4259585",
+        "arquivo_local": "data/tdc/dili.tab",
+        "sha256": "d3961647ff6df9711b6aa4b9fe59d6cbeb40f9d23dd6e9d51d6656e6e6df5ed8",
+        "descricao": "Toxicidade hepática (Drug-Induced Liver Injury); 1 = hepatotóxica"
+      },
+      "AMES": {
+        "url": "https://dataverse.harvard.edu/api/access/datafile/4259564",
+        "arquivo_local": "data/tdc/ames.tab",
+        "sha256": "825c2b4c31c9cec81aa32eb394fd24e6b32ee4959905d4272e56483ecb6f3e16",
+        "descricao": "Mutagenicidade (teste de Ames); 1 = mutagênica"
+      },
+      "hERG": {
+        "url": "https://dataverse.harvard.edu/api/access/datafile/4259588",
+        "arquivo_local": "data/tdc/herg.tab",
+        "sha256": "dfce97b6a89b710d20c93cf211f005fbee0d8445a60ca7df584cac430798a379",
+        "descricao": "Cardiotoxicidade (bloqueio do canal hERG); 1 = bloqueadora"
+      },
+      "HIA_Hou": {
+        "url": "https://dataverse.harvard.edu/api/access/datafile/4259591",
+        "arquivo_local": "data/tdc/hia_hou.tab",
+        "sha256": "9040c5985fd366acf736bca1587902af28450976410fe99db82027e5d9c713b4",
+        "descricao": "Absorção intestinal humana; 1 = absorvida"
+      }
+    }
+  },
+  "config": {
+    "validacao": "5 folds por esqueleto de Bemis-Murcko (balanced_group_folds, seed 42, igual ao script 03)",
+    "features": "Morgan/ECFP4 (raio 2, 2048 bits) + MW, LogP, TPSA, HBD, HBA, RotBonds, AromaticRings, QED",
+    "modelo_validacao": "ensemble = média das probabilidades de RandomForest(500) e LightGBM(500), seed 42",
+    "modelo_final": "3 seeds (0,1,2) x (RandomForest, LightGBM) = 6 modelos; média e desvio-padrão",
+    "limiar_alerta": 0.5
+  },
+  "endpoints": {
+    "DILI": {
+      "dados": {
+        "linhas_brutas": 475,
+        "invalidas_ou_sem_rotulo": 0,
+        "estruturas_unicas_apos_padronizacao": 475,
+        "duplicatas_removidas": 0,
+        "duplicatas_com_rotulo_conflitante_removidas": 0,
+        "moleculas_finais": 475,
+        "positivos": 236,
+        "taxa_positivos": 0.4968421052631579,
+        "n_esqueletos_murcko": 344
+      },
+      "validacao": {
+        "RF": {
+          "roc_auc_media": 0.8475920543667554,
+          "roc_auc_dp": 0.04260916107099889,
+          "pr_auc_media": 0.8483096572181819,
+          "pr_auc_dp": 0.06351139646514967,
+          "roc_auc_oof": 0.8463761435359194,
+          "pr_auc_oof": 0.8439692165091794,
+          "por_fold": [
+            {
+              "fold": 0,
+              "n_teste": 103,
+              "positivos_teste": 43,
+              "roc_auc": 0.7939922480620155,
+              "pr_auc": 0.7622426674577213
+            },
+            {
+              "fold": 1,
+              "n_teste": 86,
+              "positivos_teste": 52,
+              "roc_auc": 0.8574660633484162,
+              "pr_auc": 0.890897147602346
+            },
+            {
+              "fold": 2,
+              "n_teste": 99,
+              "positivos_teste": 45,
+              "roc_auc": 0.8022633744855967,
+              "pr_auc": 0.7831279471773177
+            },
+            {
+              "fold": 3,
+              "n_teste": 90,
+              "positivos_teste": 49,
+              "roc_auc": 0.885515181682429,
+              "pr_auc": 0.922577435764437
+            },
+            {
+              "fold": 4,
+              "n_teste": 97,
+              "positivos_teste": 47,
+              "roc_auc": 0.8987234042553192,
+              "pr_auc": 0.8827030880890874
+            }
+          ]
+        },
+        "LightGBM": {
+          "roc_auc_media": 0.8241069718693772,
+          "roc_auc_dp": 0.05368455905948679,
+          "pr_auc_media": 0.8331963116180578,
+          "pr_auc_dp": 0.06783115114242871,
+          "roc_auc_oof": 0.8198532019005744,
+          "pr_auc_oof": 0.8265271578581855,
+          "por_fold": [
+            {
+              "fold": 0,
+              "n_teste": 103,
+              "positivos_teste": 43,
+              "roc_auc": 0.7507751937984495,
+              "pr_auc": 0.7415488033859745
+            },
+            {
+              "fold": 1,
+              "n_teste": 86,
+              "positivos_teste": 52,
+              "roc_auc": 0.8354072398190044,
+              "pr_auc": 0.8868232211692261
+            },
+            {
+              "fold": 2,
+              "n_teste": 99,
+              "positivos_teste": 45,
+              "roc_auc": 0.7736625514403291,
+              "pr_auc": 0.7715880383105879
+            },
+            {
+              "fold": 3,
+              "n_teste": 90,
+              "positivos_teste": 49,
+              "roc_auc": 0.8845196615231458,
+              "pr_auc": 0.9215573345338519
+            },
+            {
+              "fold": 4,
+              "n_teste": 97,
+              "positivos_teste": 47,
+              "roc_auc": 0.8761702127659574,
+              "pr_auc": 0.8444641606906483
+            }
+          ]
+        },
+        "Ensemble": {
+          "roc_auc_media": 0.8370885191033436,
+          "roc_auc_dp": 0.05688247547394077,
+          "pr_auc_media": 0.8440579057951559,
+          "pr_auc_dp": 0.07474576574324768,
+          "roc_auc_oof": 0.8344266364087654,
+          "pr_auc_oof": 0.8401149709064496,
+          "por_fold": [
+            {
+              "fold": 0,
+              "n_teste": 103,
+              "positivos_teste": 43,
+              "roc_auc": 0.7604651162790698,
+              "pr_auc": 0.7463742458791247
+            },
+            {
+              "fold": 1,
+              "n_teste": 86,
+              "positivos_teste": 52,
+              "roc_auc": 0.8552036199095022,
+              "pr_auc": 0.8988799300662138
+            },
+            {
+              "fold": 2,
+              "n_teste": 99,
+              "positivos_teste": 45,
+              "roc_auc": 0.779835390946502,
+              "pr_auc": 0.7644773140155369
+            },
+            {
+              "fold": 3,
+              "n_teste": 90,
+              "positivos_teste": 49,
+              "roc_auc": 0.8954703832752614,
+              "pr_auc": 0.9331893724845534
+            },
+            {
+              "fold": 4,
+              "n_teste": 97,
+              "positivos_teste": 47,
+              "roc_auc": 0.894468085106383,
+              "pr_auc": 0.8773686665303515
+            }
+          ]
+        },
+        "baseline_pr_auc": 0.4968421052631579
+      },
+      "plantas_identicas_ao_dataset": 1,
+      "plantas_tanimoto_max_mediana": 0.23529411764705882,
+      "plantas_tanimoto_max_menor_0_4": 1676
+    },
+    "AMES": {
+      "dados": {
+        "linhas_brutas": 7278,
+        "invalidas_ou_sem_rotulo": 0,
+        "estruturas_unicas_apos_padronizacao": 7255,
+        "duplicatas_removidas": 23,
+        "duplicatas_com_rotulo_conflitante_removidas": 0,
+        "moleculas_finais": 7255,
+        "positivos": 3951,
+        "taxa_positivos": 0.5445899379738112,
+        "n_esqueletos_murcko": 2836
+      },
+      "validacao": {
+        "RF": {
+          "roc_auc_media": 0.8634815553461799,
+          "roc_auc_dp": 0.018909951232008528,
+          "pr_auc_media": 0.8767108487101055,
+          "pr_auc_dp": 0.04685987958663166,
+          "roc_auc_oof": 0.8637627676323094,
+          "pr_auc_oof": 0.8788387092678026,
+          "por_fold": [
+            {
+              "fold": 0,
+              "n_teste": 1637,
+              "positivos_teste": 689,
+              "roc_auc": 0.8305675993459609,
+              "pr_auc": 0.7848244163518587
+            },
+            {
+              "fold": 1,
+              "n_teste": 1429,
+              "positivos_teste": 802,
+              "roc_auc": 0.8832951512765137,
+              "pr_auc": 0.8998511897441969
+            },
+            {
+              "fold": 2,
+              "n_teste": 1433,
+              "positivos_teste": 800,
+              "roc_auc": 0.8559824249605055,
+              "pr_auc": 0.8837573389971278
+            },
+            {
+              "fold": 3,
+              "n_teste": 1346,
+              "positivos_teste": 847,
+              "roc_auc": 0.8691113040721349,
+              "pr_auc": 0.9124379604875318
+            },
+            {
+              "fold": 4,
+              "n_teste": 1410,
+              "positivos_teste": 813,
+              "roc_auc": 0.8784512970757848,
+              "pr_auc": 0.902683337969812
+            }
+          ]
+        },
+        "LightGBM": {
+          "roc_auc_media": 0.8527906136588156,
+          "roc_auc_dp": 0.016258040691759828,
+          "pr_auc_media": 0.8663652592076175,
+          "pr_auc_dp": 0.048003019143544316,
+          "roc_auc_oof": 0.8530133129014447,
+          "pr_auc_oof": 0.8684746382863437,
+          "por_fold": [
+            {
+              "fold": 0,
+              "n_teste": 1637,
+              "positivos_teste": 689,
+              "roc_auc": 0.8266429056971212,
+              "pr_auc": 0.772971439368955
+            },
+            {
+              "fold": 1,
+              "n_teste": 1429,
+              "positivos_teste": 802,
+              "roc_auc": 0.8718375512574225,
+              "pr_auc": 0.8937998345918835
+            },
+            {
+              "fold": 2,
+              "n_teste": 1433,
+              "positivos_teste": 800,
+              "roc_auc": 0.8425069115323853,
+              "pr_auc": 0.8697729373303138
+            },
+            {
+              "fold": 3,
+              "n_teste": 1346,
+              "positivos_teste": 847,
+              "roc_auc": 0.8584607230990907,
+              "pr_auc": 0.9039030799190038
+            },
+            {
+              "fold": 4,
+              "n_teste": 1410,
+              "positivos_teste": 813,
+              "roc_auc": 0.8645049767080585,
+              "pr_auc": 0.8913790048279319
+            }
+          ]
+        },
+        "Ensemble": {
+          "roc_auc_media": 0.8656348682805965,
+          "roc_auc_dp": 0.017593763047622977,
+          "pr_auc_media": 0.8792162040266724,
+          "pr_auc_dp": 0.04654169470313459,
+          "roc_auc_oof": 0.8656673410905873,
+          "pr_auc_oof": 0.8812699991652921,
+          "por_fold": [
+            {
+              "fold": 0,
+              "n_teste": 1637,
+              "positivos_teste": 689,
+              "roc_auc": 0.8369480014452548,
+              "pr_auc": 0.7883079058330268
+            },
+            {
+              "fold": 1,
+              "n_teste": 1429,
+              "positivos_teste": 802,
+              "roc_auc": 0.8860166171493116,
+              "pr_auc": 0.9031407984545164
+            },
+            {
+              "fold": 2,
+              "n_teste": 1433,
+              "positivos_teste": 800,
+              "roc_auc": 0.854977290679305,
+              "pr_auc": 0.8844984444252283
+            },
+            {
+              "fold": 3,
+              "n_teste": 1346,
+              "positivos_teste": 847,
+              "roc_auc": 0.872290034614684,
+              "pr_auc": 0.9156573058116108
+            },
+            {
+              "fold": 4,
+              "n_teste": 1410,
+              "positivos_teste": 813,
+              "roc_auc": 0.8779423975144274,
+              "pr_auc": 0.9044765656089804
+            }
+          ]
+        },
+        "baseline_pr_auc": 0.5445899379738112
+      },
+      "plantas_identicas_ao_dataset": 71,
+      "plantas_tanimoto_max_mediana": 0.37735849056603776,
+      "plantas_tanimoto_max_menor_0_4": 948
+    },
+    "hERG": {
+      "dados": {
+        "linhas_brutas": 655,
+        "invalidas_ou_sem_rotulo": 0,
+        "estruturas_unicas_apos_padronizacao": 642,
+        "duplicatas_removidas": 13,
+        "duplicatas_com_rotulo_conflitante_removidas": 3,
+        "moleculas_finais": 639,
+        "positivos": 439,
+        "taxa_positivos": 0.6870109546165885,
+        "n_esqueletos_murcko": 406
+      },
+      "validacao": {
+        "RF": {
+          "roc_auc_media": 0.8751237585581475,
+          "roc_auc_dp": 0.03118906365853635,
+          "pr_auc_media": 0.933200885744219,
+          "pr_auc_dp": 0.028502411106977713,
+          "roc_auc_oof": 0.8734111617312073,
+          "pr_auc_oof": 0.9332963537997834,
+          "por_fold": [
+            {
+              "fold": 0,
+              "n_teste": 133,
+              "positivos_teste": 84,
+              "roc_auc": 0.8468172983479105,
+              "pr_auc": 0.8888070386076186
+            },
+            {
+              "fold": 1,
+              "n_teste": 124,
+              "positivos_teste": 90,
+              "roc_auc": 0.9006535947712418,
+              "pr_auc": 0.9613060262948113
+            },
+            {
+              "fold": 2,
+              "n_teste": 126,
+              "positivos_teste": 89,
+              "roc_auc": 0.851806863042818,
+              "pr_auc": 0.9274455921484667
+            },
+            {
+              "fold": 3,
+              "n_teste": 127,
+              "positivos_teste": 89,
+              "roc_auc": 0.9237137788290952,
+              "pr_auc": 0.9668628088608009
+            },
+            {
+              "fold": 4,
+              "n_teste": 129,
+              "positivos_teste": 87,
+              "roc_auc": 0.8526272577996715,
+              "pr_auc": 0.9215829628093972
+            }
+          ]
+        },
+        "LightGBM": {
+          "roc_auc_media": 0.8433565458183754,
+          "roc_auc_dp": 0.030177641874799727,
+          "pr_auc_media": 0.9046358005241059,
+          "pr_auc_dp": 0.024913635461103596,
+          "roc_auc_oof": 0.8405353075170843,
+          "pr_auc_oof": 0.9030936862547408,
+          "por_fold": [
+            {
+              "fold": 0,
+              "n_teste": 133,
+              "positivos_teste": 84,
+              "roc_auc": 0.8157191448007775,
+              "pr_auc": 0.8718535402472343
+            },
+            {
+              "fold": 1,
+              "n_teste": 124,
+              "positivos_teste": 90,
+              "roc_auc": 0.8480392156862746,
+              "pr_auc": 0.9121866505141967
+            },
+            {
+              "fold": 2,
+              "n_teste": 126,
+              "positivos_teste": 89,
+              "roc_auc": 0.8326753720012147,
+              "pr_auc": 0.92672850368404
+            },
+            {
+              "fold": 3,
+              "n_teste": 127,
+              "positivos_teste": 89,
+              "roc_auc": 0.8994677705499704,
+              "pr_auc": 0.9333965218435226
+            },
+            {
+              "fold": 4,
+              "n_teste": 129,
+              "positivos_teste": 87,
+              "roc_auc": 0.8208812260536398,
+              "pr_auc": 0.8790137863315357
+            }
+          ]
+        },
+        "Ensemble": {
+          "roc_auc_media": 0.8705700890903063,
+          "roc_auc_dp": 0.035080014645444295,
+          "pr_auc_media": 0.9308643271453143,
+          "pr_auc_dp": 0.029056939618748046,
+          "roc_auc_oof": 0.8694988610478359,
+          "pr_auc_oof": 0.9310219380799538,
+          "por_fold": [
+            {
+              "fold": 0,
+              "n_teste": 133,
+              "positivos_teste": 84,
+              "roc_auc": 0.8402575315840622,
+              "pr_auc": 0.8866585244793628
+            },
+            {
+              "fold": 1,
+              "n_teste": 124,
+              "positivos_teste": 90,
+              "roc_auc": 0.8954248366013071,
+              "pr_auc": 0.9570297094171059
+            },
+            {
+              "fold": 2,
+              "n_teste": 126,
+              "positivos_teste": 89,
+              "roc_auc": 0.8402672335256605,
+              "pr_auc": 0.9231904420843797
+            },
+            {
+              "fold": 3,
+              "n_teste": 127,
+              "positivos_teste": 89,
+              "roc_auc": 0.9275576581904198,
+              "pr_auc": 0.9681473597630562
+            },
+            {
+              "fold": 4,
+              "n_teste": 129,
+              "positivos_teste": 87,
+              "roc_auc": 0.8493431855500821,
+              "pr_auc": 0.9192955999826669
+            }
+          ]
+        },
+        "baseline_pr_auc": 0.6870109546165885
+      },
+      "plantas_identicas_ao_dataset": 2,
+      "plantas_tanimoto_max_mediana": 0.23376623376623376,
+      "plantas_tanimoto_max_menor_0_4": 1666
+    },
+    "HIA_Hou": {
+      "dados": {
+        "linhas_brutas": 578,
+        "invalidas_ou_sem_rotulo": 0,
+        "estruturas_unicas_apos_padronizacao": 578,
+        "duplicatas_removidas": 0,
+        "duplicatas_com_rotulo_conflitante_removidas": 0,
+        "moleculas_finais": 578,
+        "positivos": 500,
+        "taxa_positivos": 0.8650519031141869,
+        "n_esqueletos_murcko": 403
+      },
+      "validacao": {
+        "RF": {
+          "roc_auc_media": 0.9676793291137938,
+          "roc_auc_dp": 0.013627194254638222,
+          "pr_auc_media": 0.994852989670855,
+          "pr_auc_dp": 0.002682943052948692,
+          "roc_auc_oof": 0.9667435897435898,
+          "pr_auc_oof": 0.9947927193625486,
+          "por_fold": [
+            {
+              "fold": 0,
+              "n_teste": 114,
+              "positivos_teste": 101,
+              "roc_auc": 0.9573495811119573,
+              "pr_auc": 0.9945783342947714
+            },
+            {
+              "fold": 1,
+              "n_teste": 115,
+              "positivos_teste": 101,
+              "roc_auc": 0.9819660537482319,
+              "pr_auc": 0.9975314714730844
+            },
+            {
+              "fold": 2,
+              "n_teste": 117,
+              "positivos_teste": 99,
+              "roc_auc": 0.94668911335578,
+              "pr_auc": 0.9901983386292781
+            },
+            {
+              "fold": 3,
+              "n_teste": 114,
+              "positivos_teste": 101,
+              "roc_auc": 0.9801980198019802,
+              "pr_auc": 0.9974854412519099
+            },
+            {
+              "fold": 4,
+              "n_teste": 118,
+              "positivos_teste": 98,
+              "roc_auc": 0.9721938775510204,
+              "pr_auc": 0.9944713627052312
+            }
+          ]
+        },
+        "LightGBM": {
+          "roc_auc_media": 0.937872752651159,
+          "roc_auc_dp": 0.0517998660683988,
+          "pr_auc_media": 0.989365818802546,
+          "pr_auc_dp": 0.009350126898427992,
+          "roc_auc_oof": 0.9429487179487179,
+          "pr_auc_oof": 0.9894743654702458,
+          "por_fold": [
+            {
+              "fold": 0,
+              "n_teste": 114,
+              "positivos_teste": 101,
+              "roc_auc": 0.8377760853008377,
+              "pr_auc": 0.9710771286597323
+            },
+            {
+              "fold": 1,
+              "n_teste": 115,
+              "positivos_teste": 101,
+              "roc_auc": 0.9823196605374822,
+              "pr_auc": 0.997519197632121
+            },
+            {
+              "fold": 2,
+              "n_teste": 117,
+              "positivos_teste": 99,
+              "roc_auc": 0.9590347923681257,
+              "pr_auc": 0.992524773207594
+            },
+            {
+              "fold": 3,
+              "n_teste": 114,
+              "positivos_teste": 101,
+              "roc_auc": 0.9413556740289414,
+              "pr_auc": 0.9918904566978919
+            },
+            {
+              "fold": 4,
+              "n_teste": 118,
+              "positivos_teste": 98,
+              "roc_auc": 0.9688775510204082,
+              "pr_auc": 0.9938175378153915
+            }
+          ]
+        },
+        "Ensemble": {
+          "roc_auc_media": 0.9664577103096669,
+          "roc_auc_dp": 0.010485145676763022,
+          "pr_auc_media": 0.9947957511028782,
+          "pr_auc_dp": 0.001964681662240168,
+          "roc_auc_oof": 0.9662820512820514,
+          "pr_auc_oof": 0.9947783615587462,
+          "por_fold": [
+            {
+              "fold": 0,
+              "n_teste": 114,
+              "positivos_teste": 101,
+              "roc_auc": 0.9535415079969536,
+              "pr_auc": 0.9941285565010649
+            },
+            {
+              "fold": 1,
+              "n_teste": 115,
+              "positivos_teste": 101,
+              "roc_auc": 0.9816124469589816,
+              "pr_auc": 0.9975123463329474
+            },
+            {
+              "fold": 2,
+              "n_teste": 117,
+              "positivos_teste": 99,
+              "roc_auc": 0.9556677890011224,
+              "pr_auc": 0.9917976093826808
+            },
+            {
+              "fold": 3,
+              "n_teste": 114,
+              "positivos_teste": 101,
+              "roc_auc": 0.9710586443259711,
+              "pr_auc": 0.9962790625006419
+            },
+            {
+              "fold": 4,
+              "n_teste": 118,
+              "positivos_teste": 98,
+              "roc_auc": 0.9704081632653061,
+              "pr_auc": 0.9942611807970563
+            }
+          ]
+        },
+        "baseline_pr_auc": 0.8650519031141869
+      },
+      "plantas_identicas_ao_dataset": 1,
+      "plantas_tanimoto_max_mediana": 0.2345679012345679,
+      "plantas_tanimoto_max_menor_0_4": 1687
+    }
+  }
+}

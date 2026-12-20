@@ -1,0 +1,49 @@
+mol_id,smiles,molecule_chembl_ids,target_chembl_ids,n_records,n_exact,n_censored_inactive,pIC50_median,active,label_source,label_conflict,MW,group,ok,error,affinity_kcal_mol,n_modes,elapsed_s
+DENV02152,Nc1ccc(C(=O)Oc2cc(N)n(S(=O)(=O)c3ccc(Oc4ccccc4)cc3)n2)cc1,CHEMBL5075008,CHEMBL5980,1,1,0,8.045757490560675,1,mediana de medidas exatas,False,450.4760000000001,ativo_chembl,True,,-8.039,9,86.4
+DENV02148,Nc1cc(OC(=O)c2ccc(-c3ccccc3)cc2)nn1S(=O)(=O)c1ccccc1,CHEMBL5092085,CHEMBL5980,1,1,0,7.920818753952375,1,mediana de medidas exatas,False,419.4620000000001,ativo_chembl,True,,-8.122,9,58.37
+DENV00390,CCOc1ccc(S(=O)(=O)n2nc(OC(=O)c3ccc(-c4ccccc4)cc3)cc2N)cc1,CHEMBL5075993,CHEMBL5980,2,2,0,7.199546208332483,1,mediana de medidas exatas,False,463.5150000000001,ativo_chembl,True,,-8.015,9,86.62
+DENV02151,Nc1ccc(C(=O)Oc2cc(N)n(S(=O)(=O)c3ccc(Br)cc3)n2)cc1,CHEMBL5081752,CHEMBL5980,1,1,0,7.130768280269024,1,mediana de medidas exatas,False,437.27500000000003,ativo_chembl,True,,-7.667,9,45.69
+DENV01807,NCc1ccc(-c2ncc(OCC3CCNCC3)nc2-c2ccc(-c3cn[nH]c3)cc2)cc1,CHEMBL4862682,CHEMBL5980,1,1,0,6.6777807052660805,1,mediana de medidas exatas,False,440.55100000000004,ativo_chembl,True,,-7.878,9,61.11
+DENV01804,NCc1ccc(-c2ncc(NCC3CCNCC3)nc2-c2ccc(-c3ccoc3)cc2)cc1,CHEMBL4862353,CHEMBL5980,1,1,0,6.537602002101044,1,mediana de medidas exatas,False,439.5630000000001,ativo_chembl,True,,-7.962,9,59.71
+DENV00244,CCCCC(=O)Nc1nc(SC(=O)CCCC)c2nc[nH]c2n1,CHEMBL5194226,CHEMBL5980,1,1,0,6.42021640338319,1,mediana de medidas exatas,False,335.433,ativo_chembl,True,,-6.139,9,38.03
+DENV01609,N=C(N)NCCC[C@H](NC(=O)[C@H](Cc1ccc(CN)cc1)NC(=O)c1ccccc1)B(O)O,CHEMBL3919119,CHEMBL5705862;CHEMBL5705863;CHEMBL5705864;CHEMBL5980,69,60,0,6.418514782832198,1,mediana de medidas exatas,False,454.3400000000001,ativo_chembl,False,vina_rc_1,,0,0.27
+DENV00909,COc1ccc(S(=O)(=O)n2nc(OC(=O)c3ccc(-c4ccccc4)cc3)cc2N)cc1,CHEMBL5083861,CHEMBL5980,3,3,0,6.301029995663981,1,mediana de medidas exatas,False,449.4880000000001,ativo_chembl,True,,-8.564,9,65.4
+DENV00910,COc1ccc(S(=O)(=O)n2nc(OC(=O)c3cccc(-c4ccccc4)c3)cc2N)cc1,CHEMBL5177343,CHEMBL5980,1,1,0,6.301029995663981,1,mediana de medidas exatas,False,449.4880000000001,ativo_chembl,True,,-8.589,9,72.65
+DENV01806,NCc1ccc(-c2ncc(OCC3CCNCC3)nc2-c2ccc(-c3ccoc3)cc2)cc1,CHEMBL4850391,CHEMBL5980,2,1,1,6.229147988357855,1,mediana de medidas exatas,True,440.5470000000001,ativo_chembl,True,,-7.692,9,59.95
+DENV01054,C[C@](NC(=O)[C@H](CCCCN)NC(=O)[C@H](CCCNC(=N)N)NC(=O)c1ccccc1)(C(N)=O)c1ccccc1,CHEMBL4469272,CHEMBL5980,1,1,0,6.221848749616356,1,mediana de medidas exatas,False,552.6800000000002,ativo_chembl,True,,-8.405,9,243.03
+DENV01272,Cc1ccc(C(=O)c2cc(O)c(O)c([N+](=O)[O-])c2)cc1,CHEMBL1324,CHEMBL5980,5,5,0,6.1938200260161125,1,mediana de medidas exatas,False,273.24399999999997,ativo_chembl,True,,-7.613,9,17.3
+DENV01810,NCc1ccc(-c2ncc(OCC3CCNCC3)nc2-c2ccc3[nH]ccc3c2)cc1,CHEMBL4853830,CHEMBL5980,1,1,0,6.1938200260161125,1,mediana de medidas exatas,False,413.52500000000003,ativo_chembl,True,,-7.825,9,64.9
+DENV02685,O=C(Nc1ccccc1)c1cc2cc(O)c(O)cc2o1,CHEMBL4865575,CHEMBL5980,1,1,0,6.161150909262744,1,mediana de medidas exatas,False,269.256,ativo_chembl,True,,-7.489,9,14.42
+DENV00764,CNCc1ccc(-c2ncc(OCC3CCNCC3)nc2-c2ccc(-c3ccoc3)cc2)cc1,CHEMBL4856850,CHEMBL5980,1,1,0,6.136677139879544,1,mediana de medidas exatas,False,454.5740000000001,ativo_chembl,True,,-7.811,9,66.43
+DENV01801,NCc1ccc(-c2ccc(NCC3CCNCC3)nc2-c2ccc(-c3ccoc3)cc2)cc1,CHEMBL4876865,CHEMBL5980,1,1,0,6.065501548756432,1,mediana de medidas exatas,False,438.5750000000001,ativo_chembl,True,,-7.793,9,70.98
+DENV01677,NC(=O)c1ccc(-c2ncc(OCC3CCNCC3)nc2-c2ccc(-c3ccoc3)cc2)cc1,CHEMBL4848934,CHEMBL5980,1,1,0,6.008773924307505,1,mediana de medidas exatas,False,454.53000000000014,ativo_chembl,True,,-8.052,9,59.34
+DENV02294,O=C(Nc1cc(-c2cccnc2)ccn1)c1cn([C@H]2CCCNC2)nn1,CHEMBL5605000,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,349.3980000000002,inativo_chembl,True,,-8.17,9,33.52
+DENV02092,NCc1cccc([C@@H]2[C@H](C(=O)O)[C@H]2c2cc(N)cc(Cl)c2)c1,CHEMBL5598789,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,316.788,inativo_chembl,True,,-6.679,9,35.19
+DENV00431,CCc1[nH]c2ccccc2c1CN1CCC(c2cscn2)CC1,CHEMBL5605166,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,325.481,inativo_chembl,True,,-6.741,9,20.9
+DENV00630,CN(C)CCOc1cccc(CNC(=O)[C@@H](NC(=O)OCc2ccccc2)c2ccc(OCc3ccccc3)cc2)c1,CHEMBL5604986,CHEMBL5980,1,0,1,,0,apenas medidas censuradas ('>' ou '<'),False,567.6860000000004,inativo_chembl,True,,-8.379,9,196.4
+DENV02139,N[C@H]1CCc2ccc(NC(=O)c3cc(Cl)cc4[nH]ncc34)cc21,CHEMBL5598662,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,326.78700000000003,inativo_chembl,True,,-7.78,9,20.95
+DENV00636,CN(C)Cc1cc(Cl)cc(C(=O)Nc2cccc(CN)c2)c1,CHEMBL5604259,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,317.8200000000001,inativo_chembl,True,,-6.988,9,30.87
+DENV01467,Cn1nc(C2CC2)c2c(C(=O)Nc3cccc(CN)c3)cc(C3CC3)nc21,CHEMBL5605232,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,361.4490000000002,inativo_chembl,True,,-7.184,9,39.73
+DENV01022,C[C@H](NC(=O)c1cccc2c1CC(=O)N2)c1cccc(S(C)(=O)=O)c1,CHEMBL5605424,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,358.41900000000004,inativo_chembl,True,,-7.21,9,30.18
+DENV01205,Cc1cc(C(=O)Nc2ccc3c(c2)CNC3)cc2nn[nH]c12,CHEMBL5604663,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,293.33,inativo_chembl,True,,-8.191,9,16.74
+DENV01694,NC1(c2cccc(NS(=O)(=O)c3ccc(Oc4ccccc4Cl)cc3)c2)CCC1,CHEMBL5606374,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,428.94100000000014,inativo_chembl,True,,-8.548,9,54.87
+DENV02346,O=C(Nc1cc(Cl)cc(C(=O)N[C@H](c2nn[nH]n2)C2CCNCC2)c1)OCc1ccccc1,CHEMBL5605990,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,469.9330000000003,inativo_chembl,True,,-8.575,9,68.34
+DENV01226,Cc1cc(C)c([C@@H](NC(=O)OCc2ccccc2)C(=O)Nc2cccc(CN)c2)c(C)c1,CHEMBL5604177,CHEMBL5980,1,0,1,,0,apenas medidas censuradas ('>' ou '<'),False,431.5360000000002,inativo_chembl,True,,-6.942,9,67.41
+DENV01867,NCc1cccc(NC(=O)[C@@H](Cc2ccccc2)NC(=O)OCc2ccccc2)c1,CHEMBL5604496,CHEMBL5980,1,0,1,,0,apenas medidas censuradas ('>' ou '<'),False,403.48200000000014,inativo_chembl,True,,-7.134,9,78.62
+DENV02402,O=C(Nc1cc(Cl)cc(C(=O)Nc2ccnc([C@H]3CCCN3)n2)c1)OCc1ccccc1,CHEMBL5604199,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,451.9140000000002,inativo_chembl,True,,-8.193,9,59.71
+DENV00778,COC(=O)[C@@H]1CC2(CC[C@@H]1NS(=O)(=O)c1ccc(Oc3ccccc3Cl)cc1)CC2,CHEMBL5605227,CHEMBL5980,1,0,1,,0,apenas medidas censuradas ('>' ou '<'),False,449.95600000000024,inativo_chembl,True,,-7.098,9,48.3
+DENV01230,Cc1cc(C)n([C@H]2CCCN(C(=O)Nc3ccc4c(c3)CNC4)C2)n1,CHEMBL5605241,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,339.4430000000001,inativo_chembl,True,,-7.676,9,29.08
+DENV02049,NCc1cccc(NC(=O)c2cc(Cl)cc3c2cnn3CC2CC2)c1,CHEMBL5604109,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,354.8410000000001,inativo_chembl,True,,-7.254,9,32.3
+DENV01261,Cc1cc2c(C(=O)Nc3ccc4c(c3)CNC4)cccc2[nH]1,CHEMBL5604354,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,291.354,inativo_chembl,True,,-7.751,9,15.42
+DENV02362,O=C(Nc1cc(Cl)cc(C(=O)Nc2ccc(S(=O)(=O)N3CCNCC3)cc2)c1)OCc1ccccc1,CHEMBL5604371,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,529.0180000000004,inativo_chembl,True,,-8.552,9,100.42
+DENV02476,O=C(Nc1ccc2c(c1)CNC2)N1CCC[C@H]1c1nc2ncccc2[nH]1,CHEMBL5604862,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,348.40999999999997,inativo_chembl,True,,-8.186,9,31.86
+DENV00870,COc1cc(O)cc(O)c1C(=O)/C=C/c1ccccc1,CHEMBL378104,CHEMBL5980,1,1,0,3.4236586497942074,0,mediana de medidas exatas,False,270.284,inativo_chembl,True,,-6.562,9,24.66
+DENV01950,NCc1cccc(NC(=O)[C@H](NC(=O)OCc2ccccc2)C2CCN(C(=O)Cc3ccccc3)CC2)c1,CHEMBL5605957,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,514.6260000000003,inativo_chembl,True,,-8.476,9,127.27
+DENV01955,NCc1cccc(NC(=O)[C@H](NC(=O)OCc2ccccc2)C2CCN(C3CCCC3)CC2)c1,CHEMBL5604468,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,464.61000000000035,inativo_chembl,True,,-8.707,9,99.16
+DENV00638,CN(C)Cc1cc(NC(=O)[C@H](NC(=O)OCc2ccccc2)c2ccc(OCc3ccccc3)cc2)sn1,CHEMBL5605979,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,530.6500000000001,inativo_chembl,True,,-7.231,9,123.48
+DENV02029,NCc1cccc(NC(=O)c2cc(Cl)cc(C(N)=O)c2)c1,CHEMBL5605058,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,303.749,inativo_chembl,True,,-6.99,9,30.75
+DENV00903,COc1ccc(OC)c([C@H]2CCCN2C(=O)Nc2ccc3c(c2)CNC3)c1,CHEMBL5604168,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,367.44900000000007,inativo_chembl,True,,-7.226,9,46.42
+DENV02242,O=C(NCc1ccco1)c1csc(Br)c1,CHEMBL5605266,CHEMBL5980,1,0,1,,0,apenas medidas censuradas ('>' ou '<'),False,286.15,inativo_chembl,True,,-5.465,9,14.16
+DENV01700,NC1CN(c2ccc(NS(=O)(=O)c3ccc(Oc4ccccc4Cl)cc3)cn2)C1,CHEMBL5604510,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,430.9170000000001,inativo_chembl,True,,-7.958,9,58.17
+DENV02649,O=C(Nc1ccc2c(c1)CNCCO2)c1cc(Cl)cc2[nH]ncc12,CHEMBL5598806,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,342.786,inativo_chembl,True,,-6.424,9,69.63
+DENV00199,CC(C)c1ncc(OC2CCC2)c(C(=O)Nc2cccc(CN)c2)n1,CHEMBL5604195,CHEMBL5980,2,0,2,,0,apenas medidas censuradas ('>' ou '<'),False,340.427,inativo_chembl,True,,-6.8,9,39.37

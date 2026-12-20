@@ -1,0 +1,171 @@
+{
+  "receptor": {
+    "pdb_id": "3U1I",
+    "serotype": "DENV-3",
+    "conformation": "fechada (cataliticamente ativa, NS2B cadeia A + NS3 cadeia B)",
+    "resolution_angstrom": 2.3,
+    "cocrystal_ligand": "Bz-Nle-Lys-Arg-Arg-H (cadeia F, peptídeo inibidor covalente ligado a Ser135)",
+    "cocrystal_heavy_atoms": 47,
+    "box_center": [
+      22.627,
+      -21.572,
+      8.412
+    ],
+    "box_size": [
+      26.0,
+      26.0,
+      26.0
+    ],
+    "triad_inside_box": {
+      "HIS51": {
+        "n_atoms": 10,
+        "centroid": [
+          21.2,
+          -12.567,
+          8.625
+        ],
+        "all_atoms_inside_box": true
+      },
+      "ASP75": {
+        "n_atoms": 8,
+        "centroid": [
+          26.475,
+          -10.477,
+          8.451
+        ],
+        "all_atoms_inside_box": true
+      },
+      "SER135": {
+        "n_atoms": 6,
+        "centroid": [
+          21.434,
+          -14.739,
+          14.919
+        ],
+        "all_atoms_inside_box": true
+      }
+    },
+    "receptor_pdbqt": "results/docking/receptor.pdbqt",
+    "receptor_clean_pdb": "results/docking/receptor_clean.pdb"
+  },
+  "redocking": {
+    "ligand_name": "Bz-Nle-Lys-Arg-Arg-H (3U1I cadeia F)",
+    "heavy_atoms": 47,
+    "rotatable_bonds": 27,
+    "exhaustiveness": 32,
+    "best_affinity_kcal_mol": -7.06,
+    "mode1_rmsd_angstrom": 10.446,
+    "best_of_9_rmsd_angstrom": 7.32,
+    "best_rmsd_mode_index": 6,
+    "mode1_centroid_shift_angstrom": 5.574,
+    "all_mode_affinities": [
+      -7.06,
+      -7.051,
+      -6.99,
+      -6.904,
+      -6.864,
+      -6.834,
+      -6.824,
+      -6.824,
+      -6.82
+    ],
+    "all_mode_rmsds": [
+      10.446,
+      9.591,
+      8.599,
+      7.676,
+      8.438,
+      7.32,
+      8.843,
+      7.91,
+      8.568
+    ],
+    "elapsed_s": 259.34,
+    "note": "Ligante cocristalizado é um peptídeo linear altamente flexível (27 ligações rotacionáveis) originalmente ligado covalentemente como hemiacetal à Ser135; redocking não-covalente com receptor rígido tende a apresentar RMSD > 2,0 Å nas caudas flexíveis, sendo o teste de enriquecimento ChEMBL (ativos vs. inativos) a validação complementar decisiva."
+  },
+  "chembl_benchmark": {
+    "n_actives_attempted": 18,
+    "n_inactives_attempted": 30,
+    "n_actives_docked": 17,
+    "n_inactives_docked": 30,
+    "mw_range_actives": [
+      269.3,
+      552.7
+    ],
+    "mw_range_inactives": [
+      270.3,
+      567.7
+    ],
+    "actives_mean_kcal_mol": -7.862,
+    "actives_median_kcal_mol": -7.878,
+    "actives_std_kcal_mol": 0.544,
+    "inactives_mean_kcal_mol": -7.502,
+    "inactives_median_kcal_mol": -7.242,
+    "inactives_std_kcal_mol": 0.793,
+    "roc_auc": 0.6353,
+    "mann_whitney_u": 186.0,
+    "p_value_one_sided_actives_stronger": 0.06468189591662485,
+    "p_value_two_sided": 0.1293637918332497
+  },
+  "brazilian_candidates_summary": {
+    "n_candidates_docked": 15,
+    "n_posebusters_all_pass": 15,
+    "best_brazilian_affinity_kcal_mol": -7.236,
+    "top_5_by_affinity": [
+      {
+        "nubbe_id": "NB01558",
+        "nome_curto": "Rhamnocitrin",
+        "organismos": "Aniba kappleri",
+        "affinity_kcal_mol": -7.236,
+        "posebusters_all_pass": true,
+        "triad_residues_touched_4A": "HIS51_B, SER135_B"
+      },
+      {
+        "nubbe_id": "NB01478",
+        "nome_curto": "Isorhamnetin",
+        "organismos": "Strychnos pseudoquina",
+        "affinity_kcal_mol": -7.03,
+        "posebusters_all_pass": true,
+        "triad_residues_touched_4A": "SER135_B"
+      },
+      {
+        "nubbe_id": "NB02319",
+        "nome_curto": "Kaempferol",
+        "organismos": "Pterogyne nitens",
+        "affinity_kcal_mol": -6.966,
+        "posebusters_all_pass": true,
+        "triad_residues_touched_4A": "SER135_B"
+      },
+      {
+        "nubbe_id": "NB02320",
+        "nome_curto": "3,7,4'-trihydroxyflavone",
+        "organismos": "Platymiscium praecox",
+        "affinity_kcal_mol": -6.903,
+        "posebusters_all_pass": true,
+        "triad_residues_touched_4A": "HIS51_B, SER135_B"
+      },
+      {
+        "nubbe_id": "NB01559",
+        "nome_curto": "Izalpinin",
+        "organismos": "Aniba riparia",
+        "affinity_kcal_mol": -6.873,
+        "posebusters_all_pass": true,
+        "triad_residues_touched_4A": "SER135_B"
+      }
+    ],
+    "myricetin_control": [
+      {
+        "nubbe_id": "NB02317",
+        "nome_curto": "Myricetin (ctrl. nat.)",
+        "affinity_kcal_mol": -7.447,
+        "posebusters_all_pass": true,
+        "triad_residues_touched_4A": "SER135_B"
+      }
+    ]
+  },
+  "figures": {
+    "fig6": "figures/fig6_docking_validacao_e_ranking.png",
+    "fig7": "figures/fig7_interacoes_sitio_ativo.png"
+  },
+  "total_elapsed_s": 790.94
+}

@@ -1,0 +1,45 @@
+{
+  "n_estruturas_nubbe": 2445,
+  "n_isoladas_de_planta": 1740,
+  "n_identicas_ao_treino": 2,
+  "identicas_ao_treino_lista": [
+    {
+      "nubbe_id": "NB02317",
+      "nome": "Myricetin",
+      "rotulo_real_se_no_treino": 1.0,
+      "pIC50_real_se_no_treino": 5.0726296369609765
+    },
+    {
+      "nubbe_id": "NB01576",
+      "nome": "(2S)-pinostrombin; Pinocembrin-7-methyl ether; (2S)-5-hydroxy-7-methoxyflavanone",
+      "rotulo_real_se_no_treino": 0.0,
+      "pIC50_real_se_no_treino": 3.4621809049267256
+    }
+  ],
+  "n_com_alerta_pains": 239,
+  "n_plantas_passam_filtros": 1211,
+  "n_plantas_passam_filtros_e_dominio": 61,
+  "prob_media_plantas": 0.07270099363253374,
+  "prob_mediana_plantas": 0.03601002289682769,
+  "n_plantas_prob_maior_0_5": 23,
+  "tanimoto_max_plantas_mediana": 0.21686746987951808,
+  "ensemble_classificacao": [
+    "RF_seed0",
+    "LGBM_seed0",
+    "MLP_seed0",
+    "RF_seed1",
+    "LGBM_seed1",
+    "MLP_seed1",
+    "RF_seed2",
+    "LGBM_seed2",
+    "MLP_seed2"
+  ],
+  "ensemble_regressao": [
+    "RF_seed0",
+    "RF_seed1",
+    "RF_seed2",
+    "LGBM_seed0",
+    "LGBM_seed1",
+    "LGBM_seed2"
+  ]
+}

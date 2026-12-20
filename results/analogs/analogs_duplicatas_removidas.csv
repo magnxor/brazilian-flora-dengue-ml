@@ -1,0 +1,17 @@
+parental,posicao,modificacao,tipo,smiles,igual_a,parental_igual_a
+NB02320,5',5'-F,substituicao_anel_B,O=c1c(O)c(-c2ccc(O)c(F)c2)oc2cc(O)ccc12,3'-F,NB02320
+NB02320,5',5'-Cl,substituicao_anel_B,O=c1c(O)c(-c2ccc(O)c(Cl)c2)oc2cc(O)ccc12,3'-Cl,NB02320
+NB02320,5',5'-CH3,substituicao_anel_B,Cc1cc(-c2oc3cc(O)ccc3c(=O)c2O)ccc1O,3'-CH3,NB02320
+NB02320,5',5'-OCH3,substituicao_anel_B,COc1cc(-c2oc3cc(O)ccc3c(=O)c2O)ccc1O,3'-OCH3,NB02320
+NB02320,6',6'-F,substituicao_anel_B,O=c1c(O)c(-c2ccc(O)cc2F)oc2cc(O)ccc12,2'-F,NB02320
+NB02320,6',6'-Cl,substituicao_anel_B,O=c1c(O)c(-c2ccc(O)cc2Cl)oc2cc(O)ccc12,2'-Cl,NB02320
+NB02320,6',6'-CH3,substituicao_anel_B,Cc1cc(O)ccc1-c1oc2cc(O)ccc2c(=O)c1O,2'-CH3,NB02320
+NB02320,6',6'-OCH3,substituicao_anel_B,COc1cc(O)ccc1-c1oc2cc(O)ccc2c(=O)c1O,2'-OCH3,NB02320
+NB02372,5',5'-F,substituicao_anel_B,O=c1cc(-c2cccc(F)c2)oc2cc(O)cc(O)c12,3'-F,NB02372
+NB02372,5',5'-Cl,substituicao_anel_B,O=c1cc(-c2cccc(Cl)c2)oc2cc(O)cc(O)c12,3'-Cl,NB02372
+NB02372,5',5'-CH3,substituicao_anel_B,Cc1cccc(-c2cc(=O)c3c(O)cc(O)cc3o2)c1,3'-CH3,NB02372
+NB02372,5',5'-OCH3,substituicao_anel_B,COc1cccc(-c2cc(=O)c3c(O)cc(O)cc3o2)c1,3'-OCH3,NB02372
+NB02372,6',6'-F,substituicao_anel_B,O=c1cc(-c2ccccc2F)oc2cc(O)cc(O)c12,2'-F,NB02372
+NB02372,6',6'-Cl,substituicao_anel_B,O=c1cc(-c2ccccc2Cl)oc2cc(O)cc(O)c12,2'-Cl,NB02372
+NB02372,6',6'-CH3,substituicao_anel_B,Cc1ccccc1-c1cc(=O)c2c(O)cc(O)cc2o1,2'-CH3,NB02372
+NB02372,6',6'-OCH3,substituicao_anel_B,COc1ccccc1-c1cc(=O)c2c(O)cc(O)cc2o1,2'-OCH3,NB02372

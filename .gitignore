@@ -1,0 +1,22 @@
+# ambientes virtuais
+.venv/
+.venv_docking/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# dados brutos (rebaixáveis com 01_fetch_chembl_dengue.py e 02_fetch_nubbe.py)
+data/raw/
+
+# logs e temporários
+log_*.txt
+results/**/log_*.txt
+results/analogs/_scoring_check.json
+*.tmp
+*.log
+
+# sistema
+.DS_Store

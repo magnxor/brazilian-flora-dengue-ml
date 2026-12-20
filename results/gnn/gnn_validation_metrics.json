@@ -1,0 +1,597 @@
+{
+  "config": {
+    "seed_splits": 42,
+    "n_splits": 5,
+    "butina_similaridade": 0.6,
+    "arquitetura": "GINE em PyTorch puro, hidden 64, 3 camadas, mean+max pooling",
+    "gnn_seeds": [
+      0,
+      1,
+      2
+    ],
+    "max_epochs": 300,
+    "patience": 30,
+    "batch": 128,
+    "otimizador": "AdamW lr 1e-3 wd 1e-4, cosine",
+    "validacao_interna": "10% do treino, estratificada (por grupo nos splits scaffold/cluster)",
+    "limiar_classificacao": 0.5,
+    "execucao": "45 treinos em paralelo (ProcessPoolExecutor, 7 processos, 1 thread cada)",
+    "torch": "2.16.0+cpu"
+  },
+  "splits": {
+    "n_esqueletos_murcko_distintos": 1868,
+    "n_clusters_butina": 1012,
+    "n_moleculas": 3070,
+    "n_ativos": 252,
+    "folds_aleatorio": [
+      {
+        "teste": 614,
+        "ativos_teste": 50
+      },
+      {
+        "teste": 614,
+        "ativos_teste": 50
+      },
+      {
+        "teste": 614,
+        "ativos_teste": 50
+      },
+      {
+        "teste": 614,
+        "ativos_teste": 51
+      },
+      {
+        "teste": 614,
+        "ativos_teste": 51
+      }
+    ],
+    "folds_scaffold": [
+      {
+        "teste": 621,
+        "ativos_teste": 50
+      },
+      {
+        "teste": 629,
+        "ativos_teste": 49
+      },
+      {
+        "teste": 593,
+        "ativos_teste": 52
+      },
+      {
+        "teste": 642,
+        "ativos_teste": 48
+      },
+      {
+        "teste": 585,
+        "ativos_teste": 53
+      }
+    ],
+    "folds_cluster_tanimoto": [
+      {
+        "teste": 613,
+        "ativos_teste": 51
+      },
+      {
+        "teste": 689,
+        "ativos_teste": 44
+      },
+      {
+        "teste": 543,
+        "ativos_teste": 56
+      },
+      {
+        "teste": 741,
+        "ativos_teste": 40
+      },
+      {
+        "teste": 484,
+        "ativos_teste": 61
+      }
+    ]
+  },
+  "splits_identicos_ao_03": true,
+  "classificacao": [
+    {
+      "split": "aleatorio",
+      "modelo": "GNN_GINE",
+      "roc_auc_media": 0.924113991660683,
+      "roc_auc_dp": 0.008166038889718407,
+      "pr_auc_media": 0.6039479522142306,
+      "pr_auc_dp": 0.036394102148466716,
+      "f1_media": 0.5539148744119913,
+      "f1_dp": 0.025570158765136488,
+      "mcc_media": 0.5296012197808798,
+      "mcc_dp": 0.02834133181003733,
+      "roc_auc_oof": 0.9224613313506146,
+      "pr_auc_oof": 0.5870170907417106,
+      "f1_oof": 0.5531914893617021,
+      "mcc_oof": 0.5280398220047752
+    },
+    {
+      "split": "scaffold",
+      "modelo": "GNN_GINE",
+      "roc_auc_media": 0.8994225170660298,
+      "roc_auc_dp": 0.026558705995113965,
+      "pr_auc_media": 0.506586800980697,
+      "pr_auc_dp": 0.15674180217109349,
+      "f1_media": 0.4823614546092173,
+      "f1_dp": 0.09015684892463345,
+      "mcc_media": 0.4595668569683683,
+      "mcc_dp": 0.07957461640465256,
+      "roc_auc_oof": 0.8888205921119335,
+      "pr_auc_oof": 0.3949325590763956,
+      "f1_oof": 0.46266829865361075,
+      "mcc_oof": 0.43674355038594037
+    },
+    {
+      "split": "cluster_tanimoto",
+      "modelo": "GNN_GINE",
+      "roc_auc_media": 0.8909346614124635,
+      "roc_auc_dp": 0.02226449039362556,
+      "pr_auc_media": 0.4651828229724376,
+      "pr_auc_dp": 0.06784210938093516,
+      "f1_media": 0.5020831686623319,
+      "f1_dp": 0.08852126358455095,
+      "mcc_media": 0.4715630352638591,
+      "mcc_dp": 0.08828238161983071,
+      "roc_auc_oof": 0.8701748679126252,
+      "pr_auc_oof": 0.3917883014535094,
+      "f1_oof": 0.49411764705882355,
+      "mcc_oof": 0.455196493806191
+    }
+  ],
+  "folds_detalhe": [
+    {
+      "split": "aleatorio",
+      "fold": 0,
+      "seed": 0,
+      "n_treino_interno": 2210,
+      "n_val_interna": 246,
+      "roc_auc_val_interna": 0.9462389380530973,
+      "melhor_epoca": 63,
+      "epocas_rodadas": 93
+    },
+    {
+      "split": "aleatorio",
+      "fold": 0,
+      "seed": 1,
+      "n_treino_interno": 2210,
+      "n_val_interna": 246,
+      "roc_auc_val_interna": 0.888716814159292,
+      "melhor_epoca": 40,
+      "epocas_rodadas": 70
+    },
+    {
+      "split": "aleatorio",
+      "fold": 0,
+      "seed": 2,
+      "n_treino_interno": 2210,
+      "n_val_interna": 246,
+      "roc_auc_val_interna": 0.9515486725663717,
+      "melhor_epoca": 31,
+      "epocas_rodadas": 61
+    },
+    {
+      "split": "aleatorio",
+      "fold": 1,
+      "seed": 0,
+      "n_treino_interno": 2210,
+      "n_val_interna": 246,
+      "roc_auc_val_interna": 0.8608407079646018,
+      "melhor_epoca": 39,
+      "epocas_rodadas": 69
+    },
+    {
+      "split": "aleatorio",
+      "fold": 1,
+      "seed": 1,
+      "n_treino_interno": 2210,
+      "n_val_interna": 246,
+      "roc_auc_val_interna": 0.911283185840708,
+      "melhor_epoca": 56,
+      "epocas_rodadas": 86
+    },
+    {
+      "split": "aleatorio",
+      "fold": 1,
+      "seed": 2,
+      "n_treino_interno": 2210,
+      "n_val_interna": 246,
+      "roc_auc_val_interna": 0.9524336283185841,
+      "melhor_epoca": 146,
+      "epocas_rodadas": 176
+    },
+    {
+      "split": "aleatorio",
+      "fold": 2,
+      "seed": 0,
+      "n_treino_interno": 2210,
+      "n_val_interna": 246,
+      "roc_auc_val_interna": 0.8993362831858408,
+      "melhor_epoca": 153,
+      "epocas_rodadas": 183
+    },
+    {
+      "split": "aleatorio",
+      "fold": 2,
+      "seed": 1,
+      "n_treino_interno": 2210,
+      "n_val_interna": 246,
+      "roc_auc_val_interna": 0.9391592920353982,
+      "melhor_epoca": 53,
+      "epocas_rodadas": 83
+    },
+    {
+      "split": "aleatorio",
+      "fold": 2,
+      "seed": 2,
+      "n_treino_interno": 2210,
+      "n_val_interna": 246,
+      "roc_auc_val_interna": 0.9579646017699115,
+      "melhor_epoca": 143,
+      "epocas_rodadas": 173
+    },
+    {
+      "split": "aleatorio",
+      "fold": 3,
+      "seed": 0,
+      "n_treino_interno": 2210,
+      "n_val_interna": 246,
+      "roc_auc_val_interna": 0.9460176991150442,
+      "melhor_epoca": 52,
+      "epocas_rodadas": 82
+    },
+    {
+      "split": "aleatorio",
+      "fold": 3,
+      "seed": 1,
+      "n_treino_interno": 2210,
+      "n_val_interna": 246,
+      "roc_auc_val_interna": 0.9498893805309735,
+      "melhor_epoca": 64,
+      "epocas_rodadas": 94
+    },
+    {
+      "split": "aleatorio",
+      "fold": 3,
+      "seed": 2,
+      "n_treino_interno": 2210,
+      "n_val_interna": 246,
+      "roc_auc_val_interna": 0.9452433628318584,
+      "melhor_epoca": 73,
+      "epocas_rodadas": 103
+    },
+    {
+      "split": "aleatorio",
+      "fold": 4,
+      "seed": 0,
+      "n_treino_interno": 2210,
+      "n_val_interna": 246,
+      "roc_auc_val_interna": 0.9084070796460176,
+      "melhor_epoca": 33,
+      "epocas_rodadas": 63
+    },
+    {
+      "split": "aleatorio",
+      "fold": 4,
+      "seed": 1,
+      "n_treino_interno": 2210,
+      "n_val_interna": 246,
+      "roc_auc_val_interna": 0.9630530973451327,
+      "melhor_epoca": 57,
+      "epocas_rodadas": 87
+    },
+    {
+      "split": "aleatorio",
+      "fold": 4,
+      "seed": 2,
+      "n_treino_interno": 2210,
+      "n_val_interna": 246,
+      "roc_auc_val_interna": 0.9065265486725664,
+      "melhor_epoca": 40,
+      "epocas_rodadas": 70
+    },
+    {
+      "split": "scaffold",
+      "fold": 0,
+      "seed": 0,
+      "n_treino_interno": 2205,
+      "n_val_interna": 244,
+      "roc_auc_val_interna": 0.9782964782964784,
+      "melhor_epoca": 22,
+      "epocas_rodadas": 52
+    },
+    {
+      "split": "scaffold",
+      "fold": 0,
+      "seed": 1,
+      "n_treino_interno": 2206,
+      "n_val_interna": 243,
+      "roc_auc_val_interna": 0.9673402255639099,
+      "melhor_epoca": 39,
+      "epocas_rodadas": 69
+    },
+    {
+      "split": "scaffold",
+      "fold": 0,
+      "seed": 2,
+      "n_treino_interno": 2194,
+      "n_val_interna": 255,
+      "roc_auc_val_interna": 0.9704347826086956,
+      "melhor_epoca": 67,
+      "epocas_rodadas": 97
+    },
+    {
+      "split": "scaffold",
+      "fold": 1,
+      "seed": 0,
+      "n_treino_interno": 2197,
+      "n_val_interna": 244,
+      "roc_auc_val_interna": 0.9688616071428571,
+      "melhor_epoca": 39,
+      "epocas_rodadas": 69
+    },
+    {
+      "split": "scaffold",
+      "fold": 1,
+      "seed": 1,
+      "n_treino_interno": 2199,
+      "n_val_interna": 242,
+      "roc_auc_val_interna": 0.9129100778852962,
+      "melhor_epoca": 25,
+      "epocas_rodadas": 55
+    },
+    {
+      "split": "scaffold",
+      "fold": 1,
+      "seed": 2,
+      "n_treino_interno": 2199,
+      "n_val_interna": 242,
+      "roc_auc_val_interna": 0.916922350719849,
+      "melhor_epoca": 16,
+      "epocas_rodadas": 46
+    },
+    {
+      "split": "scaffold",
+      "fold": 2,
+      "seed": 0,
+      "n_treino_interno": 2229,
+      "n_val_interna": 248,
+      "roc_auc_val_interna": 0.9026315789473685,
+      "melhor_epoca": 66,
+      "epocas_rodadas": 96
+    },
+    {
+      "split": "scaffold",
+      "fold": 2,
+      "seed": 1,
+      "n_treino_interno": 2227,
+      "n_val_interna": 250,
+      "roc_auc_val_interna": 0.8918694115200666,
+      "melhor_epoca": 12,
+      "epocas_rodadas": 42
+    },
+    {
+      "split": "scaffold",
+      "fold": 2,
+      "seed": 2,
+      "n_treino_interno": 2230,
+      "n_val_interna": 247,
+      "roc_auc_val_interna": 0.8929515418502203,
+      "melhor_epoca": 7,
+      "epocas_rodadas": 37
+    },
+    {
+      "split": "scaffold",
+      "fold": 3,
+      "seed": 0,
+      "n_treino_interno": 2187,
+      "n_val_interna": 241,
+      "roc_auc_val_interna": 0.9877904220009484,
+      "melhor_epoca": 21,
+      "epocas_rodadas": 51
+    },
+    {
+      "split": "scaffold",
+      "fold": 3,
+      "seed": 1,
+      "n_treino_interno": 2187,
+      "n_val_interna": 241,
+      "roc_auc_val_interna": 0.951872925557136,
+      "melhor_epoca": 9,
+      "epocas_rodadas": 39
+    },
+    {
+      "split": "scaffold",
+      "fold": 3,
+      "seed": 2,
+      "n_treino_interno": 2180,
+      "n_val_interna": 248,
+      "roc_auc_val_interna": 0.9592760180995475,
+      "melhor_epoca": 82,
+      "epocas_rodadas": 112
+    },
+    {
+      "split": "scaffold",
+      "fold": 4,
+      "seed": 0,
+      "n_treino_interno": 2229,
+      "n_val_interna": 256,
+      "roc_auc_val_interna": 0.9566271551724138,
+      "melhor_epoca": 36,
+      "epocas_rodadas": 66
+    },
+    {
+      "split": "scaffold",
+      "fold": 4,
+      "seed": 1,
+      "n_treino_interno": 2237,
+      "n_val_interna": 248,
+      "roc_auc_val_interna": 0.9348684210526316,
+      "melhor_epoca": 32,
+      "epocas_rodadas": 62
+    },
+    {
+      "split": "scaffold",
+      "fold": 4,
+      "seed": 2,
+      "n_treino_interno": 2235,
+      "n_val_interna": 250,
+      "roc_auc_val_interna": 0.9676086956521739,
+      "melhor_epoca": 28,
+      "epocas_rodadas": 58
+    },
+    {
+      "split": "cluster_tanimoto",
+      "fold": 0,
+      "seed": 0,
+      "n_treino_interno": 2212,
+      "n_val_interna": 245,
+      "roc_auc_val_interna": 0.843,
+      "melhor_epoca": 15,
+      "epocas_rodadas": 45
+    },
+    {
+      "split": "cluster_tanimoto",
+      "fold": 0,
+      "seed": 1,
+      "n_treino_interno": 2211,
+      "n_val_interna": 246,
+      "roc_auc_val_interna": 0.8779867256637168,
+      "melhor_epoca": 40,
+      "epocas_rodadas": 70
+    },
+    {
+      "split": "cluster_tanimoto",
+      "fold": 0,
+      "seed": 2,
+      "n_treino_interno": 2211,
+      "n_val_interna": 246,
+      "roc_auc_val_interna": 0.833968253968254,
+      "melhor_epoca": 25,
+      "epocas_rodadas": 55
+    },
+    {
+      "split": "cluster_tanimoto",
+      "fold": 1,
+      "seed": 0,
+      "n_treino_interno": 2142,
+      "n_val_interna": 239,
+      "roc_auc_val_interna": 0.9329401485364788,
+      "melhor_epoca": 6,
+      "epocas_rodadas": 36
+    },
+    {
+      "split": "cluster_tanimoto",
+      "fold": 1,
+      "seed": 1,
+      "n_treino_interno": 2142,
+      "n_val_interna": 239,
+      "roc_auc_val_interna": 0.962429008300568,
+      "melhor_epoca": 3,
+      "epocas_rodadas": 33
+    },
+    {
+      "split": "cluster_tanimoto",
+      "fold": 1,
+      "seed": 2,
+      "n_treino_interno": 2142,
+      "n_val_interna": 239,
+      "roc_auc_val_interna": 0.9456094364351245,
+      "melhor_epoca": 16,
+      "epocas_rodadas": 46
+    },
+    {
+      "split": "cluster_tanimoto",
+      "fold": 2,
+      "seed": 0,
+      "n_treino_interno": 2273,
+      "n_val_interna": 254,
+      "roc_auc_val_interna": 0.8221153846153846,
+      "melhor_epoca": 24,
+      "epocas_rodadas": 54
+    },
+    {
+      "split": "cluster_tanimoto",
+      "fold": 2,
+      "seed": 1,
+      "n_treino_interno": 2273,
+      "n_val_interna": 254,
+      "roc_auc_val_interna": 0.8637820512820513,
+      "melhor_epoca": 56,
+      "epocas_rodadas": 86
+    },
+    {
+      "split": "cluster_tanimoto",
+      "fold": 2,
+      "seed": 2,
+      "n_treino_interno": 2273,
+      "n_val_interna": 254,
+      "roc_auc_val_interna": 0.8360042735042735,
+      "melhor_epoca": 65,
+      "epocas_rodadas": 95
+    },
+    {
+      "split": "cluster_tanimoto",
+      "fold": 3,
+      "seed": 0,
+      "n_treino_interno": 2095,
+      "n_val_interna": 234,
+      "roc_auc_val_interna": 0.8921526586620926,
+      "melhor_epoca": 24,
+      "epocas_rodadas": 54
+    },
+    {
+      "split": "cluster_tanimoto",
+      "fold": 3,
+      "seed": 1,
+      "n_treino_interno": 2095,
+      "n_val_interna": 234,
+      "roc_auc_val_interna": 0.8947015425888665,
+      "melhor_epoca": 13,
+      "epocas_rodadas": 43
+    },
+    {
+      "split": "cluster_tanimoto",
+      "fold": 3,
+      "seed": 2,
+      "n_treino_interno": 2095,
+      "n_val_interna": 234,
+      "roc_auc_val_interna": 0.9090909090909091,
+      "melhor_epoca": 37,
+      "epocas_rodadas": 67
+    },
+    {
+      "split": "cluster_tanimoto",
+      "fold": 4,
+      "seed": 0,
+      "n_treino_interno": 2328,
+      "n_val_interna": 258,
+      "roc_auc_val_interna": 0.8798722748293327,
+      "melhor_epoca": 12,
+      "epocas_rodadas": 42
+    },
+    {
+      "split": "cluster_tanimoto",
+      "fold": 4,
+      "seed": 1,
+      "n_treino_interno": 2327,
+      "n_val_interna": 259,
+      "roc_auc_val_interna": 0.8938284518828452,
+      "melhor_epoca": 21,
+      "epocas_rodadas": 51
+    },
+    {
+      "split": "cluster_tanimoto",
+      "fold": 4,
+      "seed": 2,
+      "n_treino_interno": 2327,
+      "n_val_interna": 259,
+      "roc_auc_val_interna": 0.875109649122807,
+      "melhor_epoca": 9,
+      "epocas_rodadas": 39
+    }
+  ],
+  "tempo_total_s": 311.1218469142914
+}

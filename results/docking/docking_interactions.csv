@@ -1,0 +1,168 @@
+res_label,resname,chain,resseq,min_dist_A,hbond_min_dist_A,n_hbond_pairs,n_hydrophobic_pairs,is_triad,nubbe_id,nome_curto,affinity_kcal_mol
+PHE130(B),PHE,B,130,2.709,2.709,1,4,False,NB02319,Kaempferol,-6.966
+SER135(B),SER,B,135,2.785,2.785,3,7,True,NB02319,Kaempferol,-6.966
+LYS131(B),LYS,B,131,3.082,3.082,2,4,False,NB02319,Kaempferol,-6.966
+ASP129(B),ASP,B,129,3.145,3.171,2,6,False,NB02319,Kaempferol,-6.966
+THR134(B),THR,B,134,3.177,3.177,1,3,False,NB02319,Kaempferol,-6.966
+GLY133(B),GLY,B,133,3.201,3.201,2,4,False,NB02319,Kaempferol,-6.966
+PRO132(B),PRO,B,132,3.257,,0,18,False,NB02319,Kaempferol,-6.966
+TYR161(B),TYR,B,161,3.388,,0,6,False,NB02319,Kaempferol,-6.966
+VAL36(B),VAL,B,36,3.795,,0,1,False,NB02319,Kaempferol,-6.966
+PHE130(B),PHE,B,130,2.711,2.711,3,5,False,NB01558,Rhamnocitrin,-7.236
+SER135(B),SER,B,135,2.885,2.885,2,7,True,NB01558,Rhamnocitrin,-7.236
+TYR150(B),TYR,B,150,2.903,2.903,1,3,False,NB01558,Rhamnocitrin,-7.236
+THR134(B),THR,B,134,2.99,2.99,1,2,False,NB01558,Rhamnocitrin,-7.236
+GLY133(B),GLY,B,133,3.131,3.131,1,4,False,NB01558,Rhamnocitrin,-7.236
+LYS131(B),LYS,B,131,3.214,3.214,2,4,False,NB01558,Rhamnocitrin,-7.236
+ASP129(B),ASP,B,129,3.216,3.216,1,2,False,NB01558,Rhamnocitrin,-7.236
+PRO132(B),PRO,B,132,3.433,,0,8,False,NB01558,Rhamnocitrin,-7.236
+TYR161(B),TYR,B,161,3.477,,0,16,False,NB01558,Rhamnocitrin,-7.236
+HIS51(B),HIS,B,51,3.693,,0,3,True,NB01558,Rhamnocitrin,-7.236
+VAL36(B),VAL,B,36,3.849,,0,1,False,NB01558,Rhamnocitrin,-7.236
+PHE130(B),PHE,B,130,2.68,2.68,2,3,False,NB02320,"3,7,4'-trihydroxyflavone",-6.903
+ASP129(B),ASP,B,129,2.882,2.882,1,4,False,NB02320,"3,7,4'-trihydroxyflavone",-6.903
+ASN152(B),ASN,B,152,2.883,2.883,1,3,False,NB02320,"3,7,4'-trihydroxyflavone",-6.903
+TYR150(B),TYR,B,150,2.989,2.989,1,3,False,NB02320,"3,7,4'-trihydroxyflavone",-6.903
+GLY151(B),GLY,B,151,3.098,3.098,1,4,False,NB02320,"3,7,4'-trihydroxyflavone",-6.903
+TYR161(B),TYR,B,161,3.419,,0,19,False,NB02320,"3,7,4'-trihydroxyflavone",-6.903
+SER135(B),SER,B,135,3.542,,0,1,True,NB02320,"3,7,4'-trihydroxyflavone",-6.903
+HIS51(B),HIS,B,51,3.566,,0,10,True,NB02320,"3,7,4'-trihydroxyflavone",-6.903
+LYS131(B),LYS,B,131,2.629,2.629,1,2,False,NB01478,Isorhamnetin,-7.03
+ASN152(B),ASN,B,152,2.82,2.82,1,1,False,NB01478,Isorhamnetin,-7.03
+THR134(B),THR,B,134,3.009,3.009,1,5,False,NB01478,Isorhamnetin,-7.03
+SER135(B),SER,B,135,3.009,3.088,2,9,True,NB01478,Isorhamnetin,-7.03
+TYR161(B),TYR,B,161,3.024,3.024,1,15,False,NB01478,Isorhamnetin,-7.03
+GLY133(B),GLY,B,133,3.084,3.084,1,2,False,NB01478,Isorhamnetin,-7.03
+GLY153(B),GLY,B,153,3.096,3.096,1,5,False,NB01478,Isorhamnetin,-7.03
+PRO132(B),PRO,B,132,3.361,,0,4,False,NB01478,Isorhamnetin,-7.03
+GLY151(B),GLY,B,151,3.387,3.387,1,1,False,NB01478,Isorhamnetin,-7.03
+PHE130(B),PHE,B,130,3.593,,0,1,False,NB01478,Isorhamnetin,-7.03
+TYR150(B),TYR,B,150,3.696,,0,2,False,NB01478,Isorhamnetin,-7.03
+TYR161(B),TYR,B,161,2.963,2.963,1,19,False,NB02321,"3,7-dihydroxyflavone",-6.703
+GLY153(B),GLY,B,153,2.979,2.979,1,4,False,NB02321,"3,7-dihydroxyflavone",-6.703
+PHE130(B),PHE,B,130,2.989,,0,3,False,NB02321,"3,7-dihydroxyflavone",-6.703
+ASN152(B),ASN,B,152,3.13,3.13,1,3,False,NB02321,"3,7-dihydroxyflavone",-6.703
+HIS51(B),HIS,B,51,3.195,3.195,1,5,True,NB02321,"3,7-dihydroxyflavone",-6.703
+GLY151(B),GLY,B,151,3.307,3.307,1,6,False,NB02321,"3,7-dihydroxyflavone",-6.703
+TYR150(B),TYR,B,150,3.52,,0,4,False,NB02321,"3,7-dihydroxyflavone",-6.703
+SER135(B),SER,B,135,3.621,,0,2,True,NB02321,"3,7-dihydroxyflavone",-6.703
+ASP129(B),ASP,B,129,3.896,,0,1,False,NB02321,"3,7-dihydroxyflavone",-6.703
+THR83(A),THR,A,83,2.7,2.7,2,5,False,NB02372,Chrysin,-6.78
+ASP75(B),ASP,B,75,2.717,2.717,1,3,True,NB02372,Chrysin,-6.78
+HIS51(B),HIS,B,51,3.129,3.129,1,3,True,NB02372,Chrysin,-6.78
+ASN152(B),ASN,B,152,3.132,3.132,1,4,False,NB02372,Chrysin,-6.78
+VAL72(B),VAL,B,72,3.344,,0,2,False,NB02372,Chrysin,-6.78
+GLY0(B),GLY,B,0,3.552,,0,2,False,NB02372,Chrysin,-6.78
+ASP81(A),ASP,A,81,3.565,,0,9,False,NB02372,Chrysin,-6.78
+TRP50(B),TRP,B,50,3.565,,0,7,False,NB02372,Chrysin,-6.78
+ARG54(B),ARG,B,54,3.63,,0,3,False,NB02372,Chrysin,-6.78
+MET84(A),MET,A,84,2.935,2.935,1,4,False,NB01554,"2'-hydroxy-3,4,4',5-tetrame...",-6.729
+GLY151(B),GLY,B,151,2.965,2.965,1,2,False,NB01554,"2'-hydroxy-3,4,4',5-tetrame...",-6.729
+SER135(B),SER,B,135,3.184,3.312,1,2,True,NB01554,"2'-hydroxy-3,4,4',5-tetrame...",-6.729
+TYR150(B),TYR,B,150,3.196,3.219,1,5,False,NB01554,"2'-hydroxy-3,4,4',5-tetrame...",-6.729
+PHE130(B),PHE,B,130,3.217,3.452,1,3,False,NB01554,"2'-hydroxy-3,4,4',5-tetrame...",-6.729
+GLY153(B),GLY,B,153,3.307,3.475,1,5,False,NB01554,"2'-hydroxy-3,4,4',5-tetrame...",-6.729
+VAL155(B),VAL,B,155,3.317,3.32,1,6,False,NB01554,"2'-hydroxy-3,4,4',5-tetrame...",-6.729
+HIS51(B),HIS,B,51,3.419,3.419,1,1,True,NB01554,"2'-hydroxy-3,4,4',5-tetrame...",-6.729
+LYS131(B),LYS,B,131,3.429,,0,1,False,NB01554,"2'-hydroxy-3,4,4',5-tetrame...",-6.729
+THR83(A),THR,A,83,3.442,,0,4,False,NB01554,"2'-hydroxy-3,4,4',5-tetrame...",-6.729
+ASP129(B),ASP,B,129,3.512,,0,2,False,NB01554,"2'-hydroxy-3,4,4',5-tetrame...",-6.729
+TYR161(B),TYR,B,161,3.574,,0,22,False,NB01554,"2'-hydroxy-3,4,4',5-tetrame...",-6.729
+ASN152(B),ASN,B,152,3.602,,0,1,False,NB01554,"2'-hydroxy-3,4,4',5-tetrame...",-6.729
+SER135(B),SER,B,135,2.846,2.846,2,5,True,NB02373,5-hydroxyflavone,-6.697
+THR134(B),THR,B,134,3.118,3.118,1,2,False,NB02373,5-hydroxyflavone,-6.697
+PHE130(B),PHE,B,130,3.12,3.12,1,3,False,NB02373,5-hydroxyflavone,-6.697
+GLY133(B),GLY,B,133,3.182,3.182,1,3,False,NB02373,5-hydroxyflavone,-6.697
+PRO132(B),PRO,B,132,3.296,,0,10,False,NB02373,5-hydroxyflavone,-6.697
+LYS131(B),LYS,B,131,3.335,3.335,2,3,False,NB02373,5-hydroxyflavone,-6.697
+ASP129(B),ASP,B,129,3.496,,0,2,False,NB02373,5-hydroxyflavone,-6.697
+TYR161(B),TYR,B,161,3.631,,0,11,False,NB02373,5-hydroxyflavone,-6.697
+VAL155(B),VAL,B,155,3.771,,0,2,False,NB02373,5-hydroxyflavone,-6.697
+TYR150(B),TYR,B,150,3.791,,0,2,False,NB02373,5-hydroxyflavone,-6.697
+PHE130(B),PHE,B,130,2.62,2.62,2,3,False,NB01494,NB01494,-6.569
+TYR150(B),TYR,B,150,2.734,2.734,1,3,False,NB01494,NB01494,-6.569
+SER135(B),SER,B,135,2.923,2.923,1,0,True,NB01494,NB01494,-6.569
+GLY151(B),GLY,B,151,3.001,3.001,1,2,False,NB01494,NB01494,-6.569
+ASP129(B),ASP,B,129,3.146,3.146,1,4,False,NB01494,NB01494,-6.569
+TYR161(B),TYR,B,161,3.395,,0,28,False,NB01494,NB01494,-6.569
+GLY153(B),GLY,B,153,3.402,,0,7,False,NB01494,NB01494,-6.569
+MET84(A),MET,A,84,3.512,,0,1,False,NB01494,NB01494,-6.569
+THR83(A),THR,A,83,3.633,,0,3,False,NB01494,NB01494,-6.569
+VAL154(B),VAL,B,154,3.887,,0,1,False,NB01494,NB01494,-6.569
+ASN152(B),ASN,B,152,3.901,,0,1,False,NB01494,NB01494,-6.569
+PHE130(B),PHE,B,130,2.703,2.703,1,3,False,NB01559,Izalpinin,-6.873
+SER135(B),SER,B,135,2.823,2.823,4,8,True,NB01559,Izalpinin,-6.873
+THR134(B),THR,B,134,3.056,3.056,1,3,False,NB01559,Izalpinin,-6.873
+LYS131(B),LYS,B,131,3.072,3.072,2,4,False,NB01559,Izalpinin,-6.873
+GLY133(B),GLY,B,133,3.145,3.145,2,6,False,NB01559,Izalpinin,-6.873
+PRO132(B),PRO,B,132,3.292,,0,15,False,NB01559,Izalpinin,-6.873
+TYR161(B),TYR,B,161,3.343,,0,6,False,NB01559,Izalpinin,-6.873
+ASP129(B),ASP,B,129,3.511,,0,3,False,NB01559,Izalpinin,-6.873
+VAL36(B),VAL,B,36,3.694,,0,1,False,NB01559,Izalpinin,-6.873
+PHE130(B),PHE,B,130,2.673,2.673,2,3,False,NB02368,Apigenin,-6.871
+ASN152(B),ASN,B,152,2.891,2.891,1,3,False,NB02368,Apigenin,-6.871
+ASP129(B),ASP,B,129,2.908,2.908,1,3,False,NB02368,Apigenin,-6.871
+TYR150(B),TYR,B,150,2.973,2.973,1,3,False,NB02368,Apigenin,-6.871
+GLY151(B),GLY,B,151,3.082,3.082,1,4,False,NB02368,Apigenin,-6.871
+HIS51(B),HIS,B,51,3.397,,0,12,True,NB02368,Apigenin,-6.871
+TYR161(B),TYR,B,161,3.414,,0,19,False,NB02368,Apigenin,-6.871
+SER135(B),SER,B,135,3.533,,0,1,True,NB02368,Apigenin,-6.871
+THR83(A),THR,A,83,2.815,2.815,2,3,False,NB01553,"2'-hydroxy-3,4,4',5,6'-pent...",-6.244
+ARG54(B),ARG,B,54,2.98,2.98,1,8,False,NB01553,"2'-hydroxy-3,4,4',5,6'-pent...",-6.244
+ASP81(A),ASP,A,81,3.0,3.0,2,5,False,NB01553,"2'-hydroxy-3,4,4',5,6'-pent...",-6.244
+TRP50(B),TRP,B,50,3.092,3.092,1,5,False,NB01553,"2'-hydroxy-3,4,4',5,6'-pent...",-6.244
+GLY151(B),GLY,B,151,3.129,3.422,1,5,False,NB01553,"2'-hydroxy-3,4,4',5,6'-pent...",-6.244
+TYR161(B),TYR,B,161,3.162,3.162,2,7,False,NB01553,"2'-hydroxy-3,4,4',5,6'-pent...",-6.244
+GLY153(B),GLY,B,153,3.178,3.178,1,6,False,NB01553,"2'-hydroxy-3,4,4',5,6'-pent...",-6.244
+ASN152(B),ASN,B,152,3.203,,0,3,False,NB01553,"2'-hydroxy-3,4,4',5,6'-pent...",-6.244
+HIS51(B),HIS,B,51,3.266,3.266,1,12,True,NB01553,"2'-hydroxy-3,4,4',5,6'-pent...",-6.244
+GLY82(A),GLY,A,82,3.324,,0,4,False,NB01553,"2'-hydroxy-3,4,4',5,6'-pent...",-6.244
+ASP75(B),ASP,B,75,3.794,,0,2,True,NB01553,"2'-hydroxy-3,4,4',5,6'-pent...",-6.244
+VAL72(B),VAL,B,72,3.877,,0,1,False,NB01553,"2'-hydroxy-3,4,4',5,6'-pent...",-6.244
+SER135(B),SER,B,135,3.941,,0,1,True,NB01553,"2'-hydroxy-3,4,4',5,6'-pent...",-6.244
+PHE130(B),PHE,B,130,2.598,2.598,2,3,False,NB02423,(-)-centrolobol,-6.705
+TYR150(B),TYR,B,150,2.79,2.79,1,3,False,NB02423,(-)-centrolobol,-6.705
+VAL72(B),VAL,B,72,2.84,2.84,1,2,False,NB02423,(-)-centrolobol,-6.705
+ASP81(A),ASP,A,81,2.966,2.966,1,4,False,NB02423,(-)-centrolobol,-6.705
+ASN152(B),ASN,B,152,3.039,3.039,1,10,False,NB02423,(-)-centrolobol,-6.705
+GLY153(B),GLY,B,153,3.139,3.139,1,1,False,NB02423,(-)-centrolobol,-6.705
+ASP129(B),ASP,B,129,3.179,3.179,1,3,False,NB02423,(-)-centrolobol,-6.705
+TYR161(B),TYR,B,161,3.415,,0,22,False,NB02423,(-)-centrolobol,-6.705
+ASP75(B),ASP,B,75,3.499,,0,11,True,NB02423,(-)-centrolobol,-6.705
+TRP50(B),TRP,B,50,3.586,,0,1,False,NB02423,(-)-centrolobol,-6.705
+GLY151(B),GLY,B,151,3.61,,0,5,False,NB02423,(-)-centrolobol,-6.705
+HIS51(B),HIS,B,51,3.633,,0,4,True,NB02423,(-)-centrolobol,-6.705
+GLY82(A),GLY,A,82,3.667,,0,4,False,NB02423,(-)-centrolobol,-6.705
+SER135(B),SER,B,135,3.941,,0,1,True,NB02423,(-)-centrolobol,-6.705
+SER135(B),SER,B,135,2.746,2.746,3,6,True,NB02424,(+)-centrolobol,-5.924
+GLY151(B),GLY,B,151,2.835,2.835,1,3,False,NB02424,(+)-centrolobol,-5.924
+ASP129(B),ASP,B,129,3.017,3.017,2,6,False,NB02424,(+)-centrolobol,-5.924
+THR134(B),THR,B,134,3.082,3.082,1,2,False,NB02424,(+)-centrolobol,-5.924
+PRO132(B),PRO,B,132,3.095,,0,8,False,NB02424,(+)-centrolobol,-5.924
+HIS51(B),HIS,B,51,3.096,3.096,1,1,True,NB02424,(+)-centrolobol,-5.924
+LYS131(B),LYS,B,131,3.223,3.223,1,5,False,NB02424,(+)-centrolobol,-5.924
+GLY133(B),GLY,B,133,3.225,3.225,1,1,False,NB02424,(+)-centrolobol,-5.924
+TYR161(B),TYR,B,161,3.355,,0,13,False,NB02424,(+)-centrolobol,-5.924
+TYR150(B),TYR,B,150,3.544,,0,3,False,NB02424,(+)-centrolobol,-5.924
+PHE130(B),PHE,B,130,3.545,,0,4,False,NB02424,(+)-centrolobol,-5.924
+HIS51(B),HIS,B,51,3.083,3.083,1,7,True,NB02371,Lanceolatin B,-6.721
+PHE130(B),PHE,B,130,3.154,,0,2,False,NB02371,Lanceolatin B,-6.721
+ASN152(B),ASN,B,152,3.329,3.472,1,3,False,NB02371,Lanceolatin B,-6.721
+TYR150(B),TYR,B,150,3.38,,0,4,False,NB02371,Lanceolatin B,-6.721
+GLY151(B),GLY,B,151,3.414,3.414,1,2,False,NB02371,Lanceolatin B,-6.721
+TYR161(B),TYR,B,161,3.46,,0,20,False,NB02371,Lanceolatin B,-6.721
+GLY153(B),GLY,B,153,3.489,,0,3,False,NB02371,Lanceolatin B,-6.721
+ASP129(B),ASP,B,129,3.611,,0,2,False,NB02371,Lanceolatin B,-6.721
+SER135(B),SER,B,135,3.812,,0,2,True,NB02371,Lanceolatin B,-6.721
+TYR150(B),TYR,B,150,2.565,2.565,1,6,False,NB02317,Myricetin (ctrl. nat.),-7.447
+LYS131(B),LYS,B,131,2.689,2.689,2,5,False,NB02317,Myricetin (ctrl. nat.),-7.447
+PHE130(B),PHE,B,130,2.706,2.706,3,7,False,NB02317,Myricetin (ctrl. nat.),-7.447
+ASN152(B),ASN,B,152,2.741,2.741,1,2,False,NB02317,Myricetin (ctrl. nat.),-7.447
+GLY153(B),GLY,B,153,2.824,2.824,2,5,False,NB02317,Myricetin (ctrl. nat.),-7.447
+SER135(B),SER,B,135,2.885,2.885,2,4,True,NB02317,Myricetin (ctrl. nat.),-7.447
+TYR161(B),TYR,B,161,3.036,3.036,1,13,False,NB02317,Myricetin (ctrl. nat.),-7.447
+THR134(B),THR,B,134,3.238,3.238,1,4,False,NB02317,Myricetin (ctrl. nat.),-7.447
+GLY133(B),GLY,B,133,3.256,3.256,1,0,False,NB02317,Myricetin (ctrl. nat.),-7.447
+GLY151(B),GLY,B,151,3.396,3.396,1,1,False,NB02317,Myricetin (ctrl. nat.),-7.447
+PRO132(B),PRO,B,132,3.546,,0,3,False,NB02317,Myricetin (ctrl. nat.),-7.447
+ASP129(B),ASP,B,129,3.645,,0,1,False,NB02317,Myricetin (ctrl. nat.),-7.447

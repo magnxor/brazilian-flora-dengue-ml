@@ -1,0 +1,25 @@
+{
+  "fonte_usada": "nubbeKG (dump JSON do NuBBE_DB), https://github.com/chemnet-io/nubbeKG/blob/HEAD/oldJsonData/output.json",
+  "portal_original": "https://nubbe.iq.unesp.br/portal/ - conexão TLS falhou a partir desta máquina",
+  "linhas_no_json": 13339,
+  "compound_id_distintos": 2455,
+  "compostos_sem_smiles_ou_invalidos": 1,
+  "estruturas_unicas_apos_padronizacao": 2445,
+  "estruturas_com_organismo_associado": 2205,
+  "estruturas_com_nome": 2330,
+  "tipo_isolamento": {
+    "Isolated from plant": 1712,
+    "Semisynthesis": 323,
+    "(sem informação)": 231,
+    "Isolated from a microorganism": 105,
+    "Biotransformation product": 34,
+    "Isolated from plant; Semisynthesis": 24,
+    "Isolated from a marine organism": 8,
+    "Isolated from a microorganism; Isolated from plant": 4,
+    "Isolated from animalia": 4
+  },
+  "estruturas_isoladas_de_planta": 1740,
+  "lanapdb_v4_registros_NuBBE": 1869,
+  "lanapdb_v4_estruturas_unicas_NuBBE": 1869,
+  "estruturas_em_comum_nubbeKG_x_lanapdb": 1770
+}
