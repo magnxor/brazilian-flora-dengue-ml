@@ -204,6 +204,64 @@ Os três parentais foram re-docados com o mesmo protocolo e deram exatamente as 
 
 ![Otimização de análogos](figures/fig8_otimizacao_analogos.png)
 
+## 8. Etapa 4: sítio alostérico (PDB 6MO0) com não-flavonoides e dinâmica molecular
+
+As etapas anteriores miraram o sítio ativo, e o topo do ranking era dominado por flavonoides, que costumam trazer alertas de PAINS e catecol. Esta etapa muda o alvo para o bolso alostérico da NS2B-NS3 e restringe a busca a moléculas da flora brasileira que não são flavonoides.
+
+### 8.1 Docking no sítio alostérico
+
+**Receptor.** Entre 6MO0, 6MO1 e 6MO2, ficou o 6MO0 (DENV-2, cadeia A, 2,70 Å), que tem o inibidor alostérico não peptídico JVJ bem resolvido. A caixa de 24 × 24 × 24 Å foi centrada no JVJ. O bolso reúne resíduos como LYS1073, LYS1074, ASP1075, LEU1076, TRP1083, THR1120, VAL1147, GLY1148, LEU1149, GLY1151 e ILE1165.
+
+**Controle.** No redocking do JVJ (exhaustiveness 32), a pose de melhor pontuação (−8,019 kcal/mol) ficou a 4,24 Å da pose cristalográfica. A pose mais próxima do cristal foi o modo 7, com 3,18 Å (−7,577 kcal/mol). As duas passam das 22 checagens do PoseBusters, mas nenhuma fica abaixo de 2 Å. O protocolo coloca o ligante no bolso, mas não reproduz a pose cristalográfica com precisão.
+
+**Filtro.** Das 1.740 moléculas de planta do NuBBE_DB, 699 foram retiradas por serem flavonoides, chalconas, catecóis ou pirogalóis (SMARTS). Das 1.041 restantes, 288 passaram nos filtros de limpeza (PAINS, Lipinski, QED, AMES e hERG previstos, massa molecular). O docking com exhaustiveness 8 deu resultado para 281 delas, com mediana de −6,624 kcal/mol.
+
+**Iscas.** Contra 20 moléculas do ChEMBL pareadas por massa molecular, a mediana do top 15 (−8,445 kcal/mol) ficou abaixo da mediana das iscas (−7,822 kcal/mol), com Mann-Whitney unilateral p = 0,0011. O JVJ redocado superou 75% das iscas. A separação existe, mas a diferença de medianas é de 0,6 kcal/mol.
+
+| # | NuBBE | Molécula | Planta | Vina (kcal/mol) | QED | AMES | hERG | DILI | PoseBusters | Ligações H | Resíduos do bolso a ≤ 4 Å |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | NB02098 | 2α,3α-Dihydroxyandrostan-16-one 2β,19-hemiketal | *Trichilia claussenii* | −8,881 | 0,718 | 0,143 | 0,216 | 0,579 | 22/22 | 5 | 8 |
+| 2 | NB01167 | 2β,3β-Diacetoxypregnan-16-one | *Trichilia claussenii* | −8,829 | 0,621 | 0,117 | 0,246 | 0,169 | 22/22 | 4 | 7 |
+| 3 | NB00876 | 3-oxo-skimmiarepin | *Zanthoxylum petiolare* | −8,761 | 0,545 | 0,149 | 0,197 | 0,208 | 22/22 | 2 | 7 |
+| 4 | NB01168 | 2α,3β-Diacetoxypregnan-16-one 2β,19-hemiketal | *Trichilia claussenii* | −8,760 | 0,626 | 0,169 | 0,242 | 0,301 | 22/22 | 5 | 8 |
+| 5 | NB01165 | 2α,3β-Dihydroxypregnan-16-one 2β,19-hemiketal | *Trichilia claussenii* | −8,660 | 0,765 | 0,157 | 0,222 | 0,327 | 22/22 | 2 | 7 |
+
+Afinidade com exhaustiveness 16. Quatro dos cinco são esteroides de *Trichilia claussenii*. O ensemble de atividade treinado com dados do sítio ativo dá probabilidade média entre 0,005 e 0,024 para esses cinco, e todos ficam fora do domínio de aplicabilidade (Tanimoto máximo com o treino entre 0,15 e 0,20). Esse modelo não foi treinado para inibidores alostéricos, então a probabilidade baixa não diz muito sobre o bolso alostérico; só mostra que não há apoio do modelo de ML para essas moléculas.
+
+![Sítio alostérico e não-flavonoides](figures/fig9_sitio_alosterico_nao_flavonoides.png)
+
+### 8.2 Dinâmica molecular em água explícita na GPU do Kaggle
+
+Os dois primeiros do ranking, NB02098 e NB01167, foram simulados junto com o JVJ, que serve de controle. O kernel `magnomatth/dengue-allosteric-openmm-md` rodou no Kaggle em uma Tesla T4, com OpenMM 8.4 na plataforma CUDA. Cada complexo foi solvatado em água TIP3P com NaCl 0,15 M (33.408 átomos para o JVJ, 33.446 para o NB02098 e 33.445 para o NB01167). Campos de força: amber14 para a proteína, TIP3P para a água e OpenFF 2.1.0 (Sage) para os ligantes, com cargas AM1-BCC estimadas pelo modelo NAGL.
+
+Protocolo: minimização, 100 ps de NVT e 200 ps de NPT de equilibração, depois 5 ns de produção a 300 K e 1 atm, passo de 2 fs, com 500 quadros salvos por complexo. A produção levou cerca de 2.830 a 2.850 s por complexo (152 ns/dia), e o kernel inteiro levou 9.188 s. A temperatura média na produção ficou entre 300,4 e 300,6 K.
+
+| Complexo | RMSD Cα proteína (Å) | RMSD ligante (Å) | RMSD ligante, 2ª metade (Å) | Distância ligante–bolso (Å) | Quadros com ≥ 3 resíduos do bolso a ≤ 4 Å | Resíduos em contato (média) |
+|---|---|---|---|---|---|---|
+| JVJ (controle) | 1,936 ± 0,174 | 4,530 ± 1,042 | 4,190 ± 0,513 | 7,347 ± 0,948 | 99,0% | 4,81 |
+| NB02098 | 1,986 ± 0,313 | 2,181 ± 1,310 | 2,909 ± 1,482 | 4,091 ± 0,683 | 90,0% | 5,32 |
+| NB01167 | 1,738 ± 0,205 | 2,565 ± 0,456 | 2,522 ± 0,304 | 3,985 ± 0,496 | 100,0% | 6,44 |
+
+A proteína ficou estável nos três complexos, com RMSD dos Cα perto de 2 Å.
+
+O JVJ manteve contato com o bolso em 99% dos quadros, principalmente com LYS1074 (99%), ILE1165 (90%), THR1120 (87%) e LYS1073 (85%). O RMSD do ligante é mais alto (4,53 Å) e a distância ao centro do bolso também (7,35 Å), o que indica que ele se rearranjou dentro do bolso em relação à pose inicial sem sair dele.
+
+O NB01167 foi o mais estável dos três: RMSD do ligante de 2,57 Å, sem tendência de alta (2,52 Å na segunda metade), e pelo menos 3 resíduos do bolso em contato em todos os quadros. Os contatos mais frequentes foram TRP1083 (99%), VAL1147 (93%), ILE1165 (89%) e GLY1148 (86%).
+
+O NB02098 ficou firme nos primeiros 4 ns, mas mudou no último nanossegundo. O RMSD médio do ligante por nanossegundo foi 1,17, 1,53, 1,67 e 2,03 Å nos quatro primeiros, e 4,50 Å no quinto. No último nanossegundo, a média de resíduos do bolso em contato caiu para 2,53, e só 61% dos quadros desse trecho tiveram 3 ou mais. No fim da simulação (5,0 ns), o RMSD do ligante era 4,78 Å. Em 5 ns não dá para dizer se isso é uma saída do bolso ou uma reorientação passageira.
+
+![Dinâmica molecular no sítio alostérico](figures/fig10_dinamica_molecular_alosterica.png)
+
+Os arquivos salvos pela simulação trazem RMSD, distância ao bolso e contatos por resíduo, mas não a contagem de ligações de hidrogênio ao longo da trajetória. Por isso a retenção é medida por contatos a ≤ 4 Å. As trajetórias DCD foram lidas dentro do kernel e não vieram nos outputs baixados.
+
+### Limitações da Etapa 4
+
+- **Redocking do JVJ.** A melhor pose ficou a 4,24 Å do cristal, e a mais próxima, a 3,18 Å. As poses dos candidatos herdam essa incerteza.
+- **Pontuação do docking.** A diferença entre o top 15 e as iscas é pequena (0,6 kcal/mol nas medianas), dentro da margem de erro comum das funções de pontuação.
+- **Tempo e réplicas.** Uma réplica de 5 ns por complexo é curta para convergência e não estima energia livre de ligação. O comportamento do NB02098 no último nanossegundo mostra que 5 ns não bastam para concluir sobre a retenção dele.
+- **Sem ligações de hidrogênio na trajetória.** Só há contatos por distância.
+- **Sem bancada.** Nenhum destes não-flavonoides foi ensaiado contra a protease neste projeto.
+
 ## Limitações
 
 - **Domínio de aplicabilidade.** A maioria das moléculas de planta é pouco parecida com o treino (mediana 0,217). Vários análogos do top 10 também ficaram com Tanimoto máximo abaixo de 0,4.
@@ -218,7 +276,7 @@ Os três parentais foram re-docados com o mesmo protocolo e deram exatamente as 
 1. Ensaio enzimático da protease NS2B-NS3 com a Isorhamnetin, a 3,7,4'-tri-hidroxiflavona, a Crisina e os análogos 3'-CF3 e 3'-F da tri-hidroxiflavona, com controle positivo conhecido.
 2. Contraprova de PAINS: ensaio com detergente e na presença e ausência de agente redutor, para descartar falso positivo de flavonoide.
 3. Teste de Ames para os análogos antes de qualquer estudo maior, já que o Kaempferol mostrou que a previsão sozinha não basta.
-4. Dinâmica molecular curta dos complexos com melhor pose, para ver se o contato com a tríade se mantém.
+4. Dinâmica molecular mais longa, com réplicas, dos complexos alostéricos NB01167 e NB02098 (a Etapa 4 fez 5 ns com uma réplica), e dos complexos do sítio ativo com melhor pose.
 
 ## Como reproduzir
 
@@ -260,7 +318,12 @@ data/                               dados processados (ChEMBL, NuBBE, TDC)
 results/                            métricas, triagem, ADMET, GNN
 results/docking/                    receptor, poses, benchmark e interações
 results/analogs/                    analogs_all_scored.csv, analogs_top10_docked.csv, analogs_summary.json, poses
-figures/fig1 ... fig8               gráficos
+11_allosteric_docking_nonflavonoids.py  Etapa 4: docking no sítio alostérico 6MO0
+kaggle_md/                          kernel Kaggle da dinâmica molecular (OpenMM, GPU)
+12_figura_dinamica_molecular.py     figura 10 a partir de results/md/
+results/allosteric/                 receptor 6MO0, triagem, iscas, auditoria e poses
+results/md/                         RMSD, estado termodinâmico e resumo da dinâmica molecular
+figures/fig1 ... fig10              gráficos
 ```
 
 ## Fontes e créditos

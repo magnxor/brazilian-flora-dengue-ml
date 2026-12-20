@@ -1,0 +1,238 @@
+{
+  "receptor": {
+    "pdb_id": "6MO0",
+    "pdb_candidates_inspected": {
+      "6MO0": {
+        "resolution_angstrom": 2.7,
+        "ligand": "JVJ",
+        "selected": true,
+        "reason": "melhor resolução (2,70 Å) e ligante alostérico não-peptídico bem resolvido"
+      },
+      "6MO1": {
+        "resolution_angstrom": 3.0,
+        "ligand": "I16",
+        "selected": false
+      },
+      "6MO2": {
+        "resolution_angstrom": 2.8,
+        "ligand": "JVM",
+        "selected": false
+      }
+    },
+    "serotype": "DENV-2",
+    "chain": "A",
+    "resolution_angstrom": 2.7,
+    "cocrystal_ligand": "JVJ",
+    "cocrystal_ligand_name": "1-(4-{3-[4-(furan-3-yl)phenyl]-5-[(piperidin-4-yl)methoxy]pyrazin-2-yl}phenyl)methanamine",
+    "cocrystal_smiles": "NCc1ccc(-c2ncc(OCC3CCNCC3)nc2-c2ccc(-c3ccoc3)cc2)cc1",
+    "cocrystal_heavy_atoms": 33,
+    "cocrystal_rotatable_bonds": 7,
+    "box_center": [
+      8.801,
+      -61.031,
+      2.126
+    ],
+    "box_size": [
+      24.0,
+      24.0,
+      24.0
+    ],
+    "allosteric_pocket_residues_5A": {
+      "LYS1074": 2.72,
+      "ASP1075": 2.76,
+      "GLY1151": 2.8,
+      "ILE1165": 3.03,
+      "LEU1149": 3.04,
+      "LYS1073": 3.57,
+      "THR1120": 3.64,
+      "LEU1076": 3.78,
+      "GLY1148": 3.82,
+      "TRP1083": 4.31,
+      "HIS1051": 4.34,
+      "MET1049": 4.4,
+      "VAL1147": 4.98
+    },
+    "receptor_pdbqt": "/workspace/drug-discovery-dengue/results/allosteric/receptor_allosteric.pdbqt",
+    "receptor_clean_pdb": "/workspace/drug-discovery-dengue/results/allosteric/receptor_allosteric_clean.pdb",
+    "cocrystal_sdf": "/workspace/drug-discovery-dengue/results/allosteric/cocrystal_JVJ.sdf"
+  },
+  "redocking_JVJ": {
+    "exhaustiveness": 32,
+    "elapsed_s": 27.38,
+    "mode1_affinity_kcal_mol": -8.019,
+    "mode1_rmsd_angstrom": 4.237,
+    "best_rmsd_angstrom": 3.176,
+    "best_rmsd_mode": 7,
+    "best_rmsd_mode_affinity_kcal_mol": -7.577,
+    "all_modes_affinity": [
+      -8.019,
+      -7.912,
+      -7.87,
+      -7.681,
+      -7.611,
+      -7.61,
+      -7.577,
+      -7.565,
+      -7.459
+    ],
+    "all_modes_rmsd": [
+      4.237,
+      8.22,
+      6.81,
+      8.11,
+      8.113,
+      7.542,
+      3.176,
+      7.05,
+      9.801
+    ],
+    "posebusters_pass": 22,
+    "posebusters_total": 22,
+    "posebusters_all_passed": true,
+    "sdf_path": "/workspace/drug-discovery-dengue/results/allosteric/poses/JVJ_redocked_pose.sdf",
+    "pdbqt_path": "/workspace/drug-discovery-dengue/results/allosteric/poses/JVJ_redocked_pose.pdbqt"
+  },
+  "filtering": {
+    "n_total_plants": 1740,
+    "n_excluded_flav_cat": 699,
+    "smarts_exclusion_counts": {
+      "flavone_chromone": 195,
+      "flavanone_chromanone": 60,
+      "chromane_flavan": 0,
+      "flavonoid_2phenyl_benzopyran": 136,
+      "flavanone_2phenyl": 42,
+      "flavan_2phenyl": 61,
+      "isoflavone_3phenyl": 35,
+      "isoflavan_3phenyl": 25,
+      "chalcone_trans": 18,
+      "chalcone_any": 18,
+      "dihydrochalcone": 58,
+      "aurone": 1,
+      "catechol": 589,
+      "pyrogallol": 172
+    },
+    "n_non_flavonoids": 1041,
+    "n_eligible_docked": 288
+  },
+  "screening_exh8": {
+    "n_docked_ok": 281,
+    "median_affinity_kcal_mol": -6.624,
+    "min_affinity_kcal_mol": -8.881,
+    "max_affinity_kcal_mol": -3.379
+  },
+  "decoys_benchmark": {
+    "n_decoys": 20,
+    "mw_range": [
+      278.4,
+      509.6
+    ],
+    "decoys_median_affinity_kcal_mol": -7.822,
+    "top15_median_affinity_kcal_mol": -8.445,
+    "mannwhitney_p_one_sided": 0.0011433933008912027,
+    "jvj_beats_decoys_pct": 75.0
+  },
+  "top5_audited": [
+    {
+      "nubbe_id": "NB02098",
+      "nome": "2α,3α-Dihydroxyandrostan-16-one 2β,19-hemiketal",
+      "organismos": "Trichilia claussenii",
+      "smiles": "C[C@]12CC[C@H]3[C@@H](CC[C@H]4C[C@H](O)[C@]5(O)C[C@@]43CO5)[C@@H]1CC(=O)C2",
+      "MW": 320.4290000000001,
+      "QED": 0.7183907959512064,
+      "AMES_prob": 0.14330194425561996,
+      "hERG_prob": 0.21616486084052744,
+      "DILI_prob": 0.5793439127022326,
+      "affinity_exh8": -8.881,
+      "affinity_exh16": -8.881,
+      "posebusters_pass": 22,
+      "posebusters_total": 22,
+      "posebusters_all_passed": true,
+      "n_hbonds": 5,
+      "hbond_residues": "TRP1083(2.93Å); VAL1147(2.98Å); ASN1167(3.25Å); GLY1087(3.31Å); LEU1085(3.32Å)",
+      "n_pocket_residues_hit": 8,
+      "pocket_residues_hit": "GLY1148; ILE1165; LEU1076; LEU1149; LYS1073; LYS1074; TRP1083; VAL1147"
+    },
+    {
+      "nubbe_id": "NB01167",
+      "nome": "2β,3β-Diacetoxypregnan-16-one",
+      "organismos": "Trichilia claussenii",
+      "smiles": "CC[C@H]1C(=O)C[C@H]2[C@@H]3CC[C@H]4C[C@@H](OC(C)=O)[C@@H](OC(C)=O)C[C@]4(C)[C@H]3CC[C@]12C",
+      "MW": 418.5740000000003,
+      "QED": 0.6210649315312473,
+      "AMES_prob": 0.11664118651076977,
+      "hERG_prob": 0.24573009422473632,
+      "DILI_prob": 0.16945706832704135,
+      "affinity_exh8": -8.82,
+      "affinity_exh16": -8.829,
+      "posebusters_pass": 22,
+      "posebusters_total": 22,
+      "posebusters_all_passed": true,
+      "n_hbonds": 4,
+      "hbond_residues": "TRP1083(2.94Å); GLY1087(3.02Å); VAL1146(3.15Å); LEU1085(3.29Å)",
+      "n_pocket_residues_hit": 7,
+      "pocket_residues_hit": "GLY1148; ILE1165; LEU1076; LYS1074; THR1120; TRP1083; VAL1147"
+    },
+    {
+      "nubbe_id": "NB00876",
+      "nome": "3-oxo-skimmiarepin",
+      "organismos": "Zanthoxylum petiolare",
+      "smiles": "CC1(C)O[C@H]1[C@H]1C[C@@H]([C@@H]2CC[C@]34C[C@]23CC[C@@H]2[C@@]3(C)CCC(=O)C(C)(C)[C@@H]3C[C@@H](O)[C@]24C)C(O)O1",
+      "MW": 486.69300000000027,
+      "QED": 0.5447890057792071,
+      "AMES_prob": 0.14941219961750798,
+      "hERG_prob": 0.19695381274023305,
+      "DILI_prob": 0.2082048027338268,
+      "affinity_exh8": -8.761,
+      "affinity_exh16": -8.761,
+      "posebusters_pass": 22,
+      "posebusters_total": 22,
+      "posebusters_all_passed": true,
+      "n_hbonds": 2,
+      "hbond_residues": "TRP1083(2.84Å); ASN1167(3.07Å)",
+      "n_pocket_residues_hit": 7,
+      "pocket_residues_hit": "GLY1148; ILE1165; LEU1076; LYS1074; THR1120; TRP1083; VAL1147"
+    },
+    {
+      "nubbe_id": "NB01168",
+      "nome": "2α,3β-Diacetoxypregnan-16-one 2β,19-hemiketal",
+      "organismos": "Trichilia claussenii",
+      "smiles": "CC[C@H]1C(=O)C[C@H]2[C@@H]3CC[C@H]4C[C@@H](OC(C)=O)[C@]5(OC(C)=O)C[C@]4(CO5)[C@H]3CC[C@]12C",
+      "MW": 432.5570000000003,
+      "QED": 0.626346513981219,
+      "AMES_prob": 0.1685520041110691,
+      "hERG_prob": 0.2417704476207605,
+      "DILI_prob": 0.30144756457449334,
+      "affinity_exh8": -8.76,
+      "affinity_exh16": -8.76,
+      "posebusters_pass": 22,
+      "posebusters_total": 22,
+      "posebusters_all_passed": true,
+      "n_hbonds": 5,
+      "hbond_residues": "LEU1085(2.93Å); ASN1167(3.07Å); VAL1146(3.22Å); VAL1147(3.26Å); TRP1083(3.31Å)",
+      "n_pocket_residues_hit": 8,
+      "pocket_residues_hit": "GLY1148; ILE1165; LEU1076; LEU1149; LYS1074; THR1120; TRP1083; VAL1147"
+    },
+    {
+      "nubbe_id": "NB01165",
+      "nome": "2α,3β-Dihydroxypregnan-16-one 2β,19-hemiketal",
+      "organismos": "Trichilia claussenii",
+      "smiles": "CC[C@H]1C(=O)C[C@H]2[C@@H]3CC[C@H]4C[C@@H](O)[C@]5(O)C[C@]4(CO5)[C@H]3CC[C@]12C",
+      "MW": 348.4830000000002,
+      "QED": 0.7645603188918613,
+      "AMES_prob": 0.15681053059280722,
+      "hERG_prob": 0.22166926819557162,
+      "DILI_prob": 0.327102108670122,
+      "affinity_exh8": -8.66,
+      "affinity_exh16": -8.66,
+      "posebusters_pass": 22,
+      "posebusters_total": 22,
+      "posebusters_all_passed": true,
+      "n_hbonds": 2,
+      "hbond_residues": "VAL1147(2.96Å); LEU1085(2.98Å)",
+      "n_pocket_residues_hit": 7,
+      "pocket_residues_hit": "GLY1148; ILE1165; LEU1076; LEU1149; LYS1074; TRP1083; VAL1147"
+    }
+  ],
+  "figure9": "/workspace/drug-discovery-dengue/figures/fig9_sitio_alosterico_nao_flavonoides.png",
+  "total_elapsed_s": 341.6
+}
